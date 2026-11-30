@@ -97,15 +97,52 @@
   margin-bottom: 22px;
 }
 
-/* Título Principal */
+/* Título Principal con Efecto de Brillo Luminoso Recurrente (Text Shimmer) */
 .hero-main-title {
   font-size: 44px;
   font-weight: 800;
-  color: #ffffff;
   line-height: 1.18;
   margin: 0 0 20px 0;
-  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
   letter-spacing: -0.5px;
+  display: inline-block;
+  max-width: 100%;
+
+  /* Color base de reserva */
+  color: #ffffff;
+
+  /* Haz de brillo luminoso en gradiente diagonal */
+  background: linear-gradient(
+    115deg,
+    #ffffff 0%,
+    #ffffff 36%,
+    #bae6fd 45%,
+    #ffffff 50%,
+    #7f7dfc 55%,
+    #ffffff 64%,
+    #ffffff 100%
+  );
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent !important;
+
+  /* Animación continua del brillo que recorre las letras */
+  animation: textShineBeam 4.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.45));
+}
+
+@keyframes textShineBeam {
+  0% {
+    background-position: 140% 0;
+    filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.45));
+  }
+  25% {
+    filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.45)) drop-shadow(0 0 16px rgba(56, 189, 248, 0.7));
+  }
+  50%, 100% {
+    background-position: -140% 0;
+    filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.45));
+  }
 }
 
 /* Párrafo Descriptivo */
@@ -181,7 +218,7 @@
 
 .program-card-item {
   background: #ffffff;
-  border-radius: 10px;
+  border-radius: 16px;
   padding: 28px 18px 24px 18px;
   display: flex;
   flex-direction: column;
@@ -190,18 +227,77 @@
   text-decoration: none;
   box-shadow: var(--inicio-card-shadow);
   border: 1px solid rgba(226, 232, 240, 0.8);
-  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), 
+              box-shadow 0.4s ease, 
+              border-color 0.4s ease;
   position: relative;
   overflow: hidden;
+  z-index: 1;
 }
 
+/* Olas de agua creadas con pseudo-elementos */
+.program-card-item::before,
+.program-card-item::after {
+  content: '';
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  left: 50%;
+  margin-left: -250px;
+  top: 110%;
+  border-radius: 40% 43% 38% 44%;
+  pointer-events: none;
+  z-index: 1;
+  will-change: transform, top;
+  transition: top 0.85s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Ola de agua trasera (más clara y translúcida) */
+.program-card-item::before {
+  background: linear-gradient(180deg, rgba(56, 189, 248, 0.75) 0%, rgba(14, 165, 233, 0.85) 100%);
+  animation: cardWaterWave 6s infinite linear;
+}
+
+/* Ola de agua frontal (más profunda, con mayor opacidad y ligero retardo) */
+.program-card-item::after {
+  background: linear-gradient(180deg, rgba(14, 165, 233, 0.92) 0%, rgba(2, 132, 199, 0.98) 100%);
+  border-radius: 44% 38% 43% 40%;
+  animation: cardWaterWave 8s infinite linear reverse;
+  transition-delay: 0.04s;
+}
+
+/* Al pasar el cursor: el agua sube y llena completamente la tarjeta */
 .program-card-item:hover {
   transform: translateY(-8px);
-  box-shadow: var(--inicio-card-shadow-hover);
-  border-color: #cbd5e1;
+  box-shadow: 0 20px 35px -8px rgba(2, 132, 199, 0.5), 0 0 20px rgba(56, 189, 248, 0.35);
+  border-color: rgba(56, 189, 248, 0.5);
 }
 
-/* Iconos de las tarjetas con sus colores específicos */
+.program-card-item:hover::before {
+  top: -160px;
+}
+
+.program-card-item:hover::after {
+  top: -140px;
+}
+
+/* Animación de rotación continua de las olas */
+@keyframes cardWaterWave {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Contenido de la tarjeta: siempre por encima del agua */
+.program-card-icon,
+.program-card-title {
+  position: relative;
+  z-index: 2;
+}
+
 .program-card-icon {
   width: 58px;
   height: 58px;
@@ -209,16 +305,21 @@
   align-items: center;
   justify-content: center;
   margin-bottom: 18px;
-  transition: transform 0.3s ease;
+  transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), 
+              color 0.35s ease, 
+              filter 0.35s ease;
 }
 
 .program-card-item:hover .program-card-icon {
-  transform: scale(1.1);
+  transform: scale(1.15);
+  color: #ffffff !important;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.25));
 }
 
 .program-card-icon svg {
   width: 48px;
   height: 48px;
+  transition: stroke 0.3s ease, fill 0.3s ease;
 }
 
 /* Color específico para cada icono según la imagen */
@@ -249,11 +350,21 @@
   font-weight: 700;
   color: var(--inicio-text-dark);
   line-height: 1.35;
-  transition: color 0.2s ease;
+  transition: color 0.35s ease, text-shadow 0.35s ease;
 }
 
 .program-card-item:hover .program-card-title {
-  color: #3b28cc;
+  color: #ffffff !important;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+}
+
+/* Ajustes de contraste para detalles interiores SVG en hover */
+.program-card-item:hover .program-card-icon circle[fill="#ffffff"] {
+  fill: rgba(2, 132, 199, 0.8);
+}
+
+.program-card-item:hover .program-card-icon path[fill="#ffffff"] {
+  fill: #0284c7;
 }
 
 /* ==========================================================================
