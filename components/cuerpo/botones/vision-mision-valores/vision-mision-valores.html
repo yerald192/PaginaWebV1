@@ -23,21 +23,21 @@
   <!-- ====================================================================
        2. NAVEGACIÓN POR PESTAÑAS (TABS CENTRADOS)
        ==================================================================== -->
-  <section class="vm-tabs-section py-8 px-5">
+  <section class="vm-tabs-section">
     <div class="vm-tabs-nav-container max-w-[1200px] mx-auto">
-      <ul class="vm-tabs-nav flex flex-wrap justify-center gap-3 list-none p-0 m-0" role="tablist">
+      <ul class="vm-tabs-nav" role="tablist">
         <li role="presentation">
-          <button class="vm-tab-btn active inline-flex items-center gap-2 font-semibold px-6 py-3 rounded-full transition-all duration-200 shadow-sm" id="tabBtnMision" data-target="paneMision" role="tab" aria-selected="true" aria-controls="paneMision">
+          <button class="vm-tab-btn active" id="tabBtnMision" data-target="paneMision" role="tab" aria-selected="true" aria-controls="paneMision">
             Nuestra Misión
           </button>
         </li>
         <li role="presentation">
-          <button class="vm-tab-btn inline-flex items-center gap-2 font-semibold px-6 py-3 rounded-full transition-all duration-200 shadow-sm" id="tabBtnVision" data-target="paneVision" role="tab" aria-selected="false" aria-controls="paneVision">
+          <button class="vm-tab-btn" id="tabBtnVision" data-target="paneVision" role="tab" aria-selected="false" aria-controls="paneVision">
             Nuestra Visión
           </button>
         </li>
         <li role="presentation">
-          <button class="vm-tab-btn inline-flex items-center gap-2 font-semibold px-6 py-3 rounded-full transition-all duration-200 shadow-sm" id="tabBtnValores" data-target="paneValores" role="tab" aria-selected="false" aria-controls="paneValores">
+          <button class="vm-tab-btn" id="tabBtnValores" data-target="paneValores" role="tab" aria-selected="false" aria-controls="paneValores">
             Valores Institucionales
           </button>
         </li>
@@ -67,15 +67,18 @@
 
           <!-- Lado Derecho: Contenido de Misión -->
           <div class="vm-text-wrap flex flex-col items-start gap-5">
-            <span class="vm-section-badge inline-block bg-indigo-100 text-indigo-700 text-xs font-bold uppercase tracking-wider px-4 py-1.5 rounded-full">Misión</span>
+            <span class="vm-section-badge">Misión</span>
             <p class="vm-paragraph text-slate-700 text-base leading-relaxed text-justify">
               Al 2031, somos un IES de excelencia, licenciada, que lidera en la formación integral de profesionales competitivos, innovadores, fomentamos el emprendimiento, la calidad en nuestros productos y servicios, reconocidos a nivel regional y nacional por la formación de profesionales comprometidos con la calidad y cuidado del medio ambiente.
             </p>
-            <a href="#presentacion" class="vm-action-btn inline-flex items-center gap-2 font-bold text-white bg-brand-600 hover:bg-brand-700 px-6 py-3 rounded-full transition-all shadow-md" title="Conoce más sobre nuestra institución">
+            <a href="#presentacion" class="vm-action-btn" title="Conoce más sobre nuestra institución">
               <span>Sobre Nosotros</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
-                <polyline points="9 18 15 12 9 6"></polyline>
-              </svg>
+              <span class="vm-btn-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </span>
             </a>
           </div>
 
@@ -96,15 +99,18 @@
           </div>
 
           <div class="vm-text-wrap flex flex-col items-start gap-5">
-            <span class="vm-section-badge inline-block bg-indigo-100 text-indigo-700 text-xs font-bold uppercase tracking-wider px-4 py-1.5 rounded-full">Visión</span>
+            <span class="vm-section-badge">Visión</span>
             <p class="vm-paragraph text-slate-700 text-base leading-relaxed text-justify">
               Brindar formación profesional técnica de calidad, inclusiva y pertinente a las demandas laborales y productivas, promoviendo el emprendimiento, la investigación aplicada y la práctica de valores que contribuyan al desarrollo socioeconómico sostenible de la provincia de Huanta y la región de Ayacucho.
             </p>
-            <a href="#presentacion" class="vm-action-btn inline-flex items-center gap-2 font-bold text-white bg-brand-600 hover:bg-brand-700 px-6 py-3 rounded-full transition-all shadow-md" title="Conoce más sobre nuestra institución">
+            <a href="#presentacion" class="vm-action-btn" title="Conoce más sobre nuestra institución">
               <span>Sobre Nosotros</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
-                <polyline points="9 18 15 12 9 6"></polyline>
-              </svg>
+              <span class="vm-btn-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </span>
             </a>
           </div>
 

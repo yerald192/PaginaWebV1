@@ -62,6 +62,9 @@ document.addEventListener('DOMContentLoaded', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
+  // Exponer navegación global para transiciones y animaciones
+  window.navigateToView = showView;
+
   function handleHash() {
     const hash = window.location.hash.replace('#', '').trim();
     if (views[hash]) {
