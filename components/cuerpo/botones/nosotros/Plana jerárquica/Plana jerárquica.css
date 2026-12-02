@@ -18,7 +18,7 @@
 .plana-jerarquica-wrapper .pagetitle {
   position: relative;
   background: linear-gradient(rgba(15, 23, 42, 0.78), rgba(30, 27, 75, 0.85)),
-              url('../../../../assets/images/banner-bg.jpg') center center / cover no-repeat,
+              url('../../../../../assets/images/banner-bg.jpg') center center / cover no-repeat,
               #1b2a49;
   color: #ffffff;
   padding: 80px 20px 75px 20px;

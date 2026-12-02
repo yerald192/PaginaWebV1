@@ -25,7 +25,7 @@
 .admision-wrapper .adm-hero-banner {
   position: relative;
   background: linear-gradient(rgba(10, 20, 42, 0.72), rgba(15, 23, 42, 0.82)),
-              url('../../../../assets/images/vision-mision-bg.jpg') center center / cover no-repeat,
+              url('../../../../../assets/images/vision-mision-bg.jpg') center center / cover no-repeat,
               #1b2a49;
   color: #ffffff;
   padding: 88px 20px 84px 20px;
@@ -230,7 +230,7 @@
 }
 
 .admision-wrapper .adm-fancy-overlay::after {
-  background-image: url('../../../../assets/images/overlay-shape1.png');
+  background-image: url('../../../../../assets/images/overlay-shape1.png');
   background-repeat: no-repeat;
   background-position: top right;
 }
@@ -565,7 +565,7 @@
    7. Sección CTA Final: Resultados Admisión 2026
    -------------------------------------------------- */
 .admision-wrapper .adm-results-cta-section {
-  background-image: url('../../../../assets/images/team-bg-section.png');
+  background-image: url('../../../../../assets/images/team-bg-section.png');
   background-position: bottom center;
   background-repeat: no-repeat;
   background-size: cover;

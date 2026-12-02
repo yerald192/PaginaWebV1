@@ -63,7 +63,7 @@
    -------------------------------------------------- */
 .ct-pagetitle {
   position: relative;
-  background-image: url('../../../../assets/images/banner.jpg');
+  background-image: url('../../../../../assets/images/banner.jpg');
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;

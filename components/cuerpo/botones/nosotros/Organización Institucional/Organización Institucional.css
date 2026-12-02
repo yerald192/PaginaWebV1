@@ -28,7 +28,7 @@
 .organizacion-institucional-wrapper .page-title {
   position: relative;
   background: linear-gradient(rgba(10, 25, 50, 0.78), rgba(15, 23, 42, 0.85)),
-              url('../../../../assets/images/organizacion-institucional.jpg') center center / cover no-repeat,
+              url('../../../../../assets/images/organizacion-institucional.jpg') center center / cover no-repeat,
               #1b2a49;
   color: #ffffff;
   padding: 85px 20px;

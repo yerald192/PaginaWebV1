@@ -19,7 +19,7 @@
 .vision-mision-wrapper .vm-hero-banner {
   position: relative;
   background: linear-gradient(rgba(10, 20, 42, 0.72), rgba(15, 23, 42, 0.82)),
-    url('../../../../assets/images/vision-mision-bg.jpg') center center / cover no-repeat,
+    url('../../../../../assets/images/vision-mision-bg.jpg') center center / cover no-repeat,
     #1b2a49;
   color: #ffffff;
   padding: 85px 20px 80px 20px;

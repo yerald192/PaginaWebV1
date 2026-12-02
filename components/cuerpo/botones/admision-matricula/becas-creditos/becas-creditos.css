@@ -31,7 +31,7 @@
 .becas-wrapper .bec-hero-banner {
   position: relative;
   background: linear-gradient(rgba(10, 20, 42, 0.72), rgba(15, 23, 42, 0.82)),
-              url('../../../../assets/images/matricula-hero-bg.jpg') center center / cover no-repeat,
+              url('../../../../../assets/images/matricula-hero-bg.jpg') center center / cover no-repeat,
               #1b2a49;
   color: #ffffff;
   padding: 88px 20px 84px 20px;
@@ -256,7 +256,7 @@
    4. Banda Decorativa Inferior (team-bg-section.png)
    -------------------------------------------------- */
 .becas-wrapper .bec-bottom-band {
-  background-image: url('../../../../assets/images/team-bg-section.png');
+  background-image: url('../../../../../assets/images/team-bg-section.png');
   background-position: bottom center;
   background-repeat: no-repeat;
   background-size: cover;
