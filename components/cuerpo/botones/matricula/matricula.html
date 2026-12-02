@@ -1,0 +1,220 @@
+<!-- ====================================================================
+     COMPONENTE: MATRÍCULA (Replicado de iestphuanta.edu.pe/matricula/)
+     Ubicación: components/cuerpo/botones/matricula/
+     Estilos: components/cuerpo/botones/matricula/matricula.css
+     ==================================================================== -->
+<div class="matricula-wrapper w-full relative font-sans text-slate-800 bg-white animate-fade-in" id="matriculaSection">
+
+  <!-- ====================================================================
+       1. BANNER HERO SUPERIOR (Graduación, título centrado y breadcrumb)
+       ==================================================================== -->
+  <section class="mat-hero-banner relative text-white py-20 px-5 text-center shadow-inner overflow-hidden" aria-label="Banner de Matrícula">
+    <div class="mat-hero-container max-w-[1200px] mx-auto relative z-10">
+      <h1 class="mat-hero-title text-3xl sm:text-4xl lg:text-[42px] font-extrabold tracking-tight mb-3">Matricula</h1>
+      <ul class="mat-hero-breadcrumb flex justify-center items-center gap-2.5 text-sm sm:text-[15px] font-medium">
+        <li><a href="#inicio" class="breadcrumb-home-link text-white hover:text-sky-400 transition-colors" title="Volver al Inicio">Home</a></li>
+        <li class="mat-bc-sep" aria-hidden="true">»</li>
+        <li><span class="mat-bc-current text-slate-200">Matricula</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       2. INTRODUCCIÓN: PROCESO DE MATRÍCULA
+       ==================================================================== -->
+  <section class="mat-intro-section px-5 sm:px-8 bg-white">
+    <div class="mat-container max-w-[1140px] mx-auto">
+      <div class="mat-heading text-center">
+        <div class="mat-sub-title">
+          <span>Proceso de</span>
+        </div>
+        <h2 class="mat-title-main">Matricula</h2>
+      </div>
+
+      <div class="mat-intro-text">
+        <p>
+          Es el proceso formal y voluntario mediante el cual el estudiante se matricula en sistema registrado en un Programa de Estudios específico que se va a desarrollar en el IEST PÚBLICO “HUANTA”. La matrícula acredita la condición de estudiante, estableciéndose en el Reglamento Interno los deberes y derechos que le corresponden.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       3. REQUISITOS PARA EL PROCESO DE MATRÍCULA
+       ==================================================================== -->
+  <section class="mat-requirements-section px-5 sm:px-8 bg-white">
+    <div class="mat-container max-w-[1140px] mx-auto">
+
+      <!-- Tarjeta Título Centrada -->
+      <div class="mat-req-header-wrap">
+        <div class="mat-req-card">
+          <div class="mat-req-icon" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <defs>
+                <linearGradient id="matReqGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#9000FF" />
+                  <stop offset="100%" stop-color="#2439FF" />
+                </linearGradient>
+              </defs>
+              <rect x="6" y="7" width="18" height="22" rx="2" stroke="url(#matReqGrad)" />
+              <line x1="10" y1="13" x2="17" y2="13" stroke="url(#matReqGrad)" />
+              <line x1="10" y1="18" x2="15" y2="18" stroke="url(#matReqGrad)" />
+              <line x1="10" y1="23" x2="19" y2="23" stroke="url(#matReqGrad)" />
+              <path d="M27.5 10.5l3 3-11 11-4 1 1-4 11-11z" fill="#EBEAFF" stroke="url(#matReqGrad)" />
+            </svg>
+          </div>
+          <div class="mat-req-meta">
+            <h4 class="mat-req-title">Requisitos para el proceso de matrícula</h4>
+          </div>
+        </div>
+      </div>
+
+      <!-- Detalle de Requisitos -->
+      <div class="mat-req-content">
+        <div class="mat-req-block">
+          <p class="mat-req-heading"><strong>Matricula de ingresante</strong></p>
+          <p class="mat-req-sub">a. En el caso de los ingresantes al primer periodo académico, los requisitos de matrícula son:</p>
+          <ul class="mat-req-list">
+            <li>✓ Pago por derecho de matrícula.</li>
+          </ul>
+        </div>
+
+        <div class="mat-req-block">
+          <p class="mat-req-heading"><strong>Ratificación de matricula</strong></p>
+          <p class="mat-req-sub">a. Para los estudiantes del segundo (II) al sexto (VI) periodo académico, los requisitos para la ratificación son:</p>
+          <ul class="mat-req-list">
+            <li>✓ Boleta de notas.</li>
+            <li>✓ Haber aprobado como mínimo el setenta y cinco por ciento (75 %) de los créditos del periodo académico inmediato anterior.</li>
+            <li>✓ Estar al día con la EFSRT</li>
+            <li>✓ Pago por derecho de matrícula.</li>
+          </ul>
+          <p class="mat-req-note">
+            Además, los estudiantes del III al VI periodo académico que deban alguna unidad didáctica de periodos académico anteriores, deben matricularse primero a esta unidad didáctica como repitencia o subsanación y con los créditos restantes a la matricula del periodo académico vigente.
+          </p>
+        </div>
+
+        <div class="mat-req-block">
+          <p class="mat-req-heading"><strong>b. Para los estudiantes por reincorporación de estudios por licencia o repitencia, los requisitos son:</strong></p>
+          <ul class="mat-req-list">
+            <li>✓ Resolución Directoral de reincorporación.</li>
+            <li>✓ Boleta de notas.</li>
+            <li>✓ Pago por derecho de matrícula.</li>
+          </ul>
+        </div>
+
+        <div class="mat-req-block">
+          <p class="mat-req-heading"><strong>Matrícula de unidad de repitencia(subsanación)</strong></p>
+          <p class="mat-req-sub">Para los estudiantes del tercero (III) al sexto (VI) periodo académico que lleven unidades de repitencia (subsanación) se agregan como requisitos en todos los casos:</p>
+          <ul class="mat-req-list">
+            <li>✓ Pago por derecho de matrícula de unidad de repitencia(subsanación).</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       4. TARIFARIO DE MATRÍCULA
+       ==================================================================== -->
+  <section class="mat-tarifario-section px-5 sm:px-8 bg-white">
+    <div class="mat-container max-w-[1140px] mx-auto">
+
+      <div class="mat-section-heading text-center">
+        <h3 class="mat-section-title">
+          Tarifario de <cite class="mat-text-highlight">Matrícula</cite>
+        </h3>
+      </div>
+
+      <div class="mat-table-wrap mat-table-responsive">
+        <table class="mat-table mat-tarifario-table">
+          <thead>
+            <tr>
+              <th>Concepto</th>
+              <th class="mat-col-cost">Costo – Detalle</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Pago por derecho de matrícula de ingresante</td>
+              <td class="mat-col-cost">S/ 80.00</td>
+            </tr>
+            <tr>
+              <td>Pago por derecho de ratificación de matricula</td>
+              <td class="mat-col-cost">S/ 80.00</td>
+            </tr>
+            <tr>
+              <td>Pago por derecho de matrícula de unidad de repitencia (subsanación)</td>
+              <td class="mat-col-cost">S/ 50.00</td>
+            </tr>
+            <tr>
+              <td>Plazo para inscripción al proceso de matrícula (marzo)</td>
+              <td class="mat-col-cost">—</td>
+            </tr>
+            <tr>
+              <td>Plazo para inscripción al proceso de matrícula (agosto)</td>
+              <td class="mat-col-cost"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       5. RESERVA DE MATRÍCULA (Con fondo decorativo team-bg-section.png)
+       ==================================================================== -->
+  <section class="mat-reserva-section px-5 sm:px-8">
+    <div class="mat-container max-w-[1140px] mx-auto">
+
+      <div class="mat-section-heading text-center">
+        <h3 class="mat-section-title">
+          Reserva de <cite class="mat-text-highlight">Matrícula</cite>
+        </h3>
+      </div>
+
+      <div class="mat-reserva-body">
+        <p>
+          Es el proceso formal y voluntario mediante el cual el ingresante registrado en un programa de estudios reserva su matrícula en el IES hasta por un máximo de 4 periodos académicos. La reserva de matrícula acredita la condición de ingresante, estableciéndose en el Reglamento Interno los deberes y derechos que le corresponden.
+        </p>
+
+        <p class="mat-req-heading"><strong>Los requisitos son:</strong></p>
+        <ul class="mat-req-list">
+          <li>✓ Solicitud ( FUT).</li>
+          <li>✓ Pago por derecho de reserva de matrícula.</li>
+        </ul>
+
+        <div class="mat-table-wrap mat-table-responsive mat-reserva-table-wrap">
+          <table class="mat-table mat-tarifario-table">
+            <thead>
+              <tr>
+                <th>Concepto</th>
+                <th class="mat-col-cost">Costo</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Pago por derecho de reserva de matrícula</td>
+                <td class="mat-col-cost">S/ 100.00</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ====================================================================
+       6. NOTA FINAL DE FECHAS DE MATRÍCULA
+       ==================================================================== -->
+  <section class="mat-dates-note-section px-5 sm:px-8 bg-white">
+    <div class="mat-container max-w-[1140px] mx-auto">
+      <p class="mat-dates-note">
+        Las matrículas para los estudiantes regulares se realizarán del 16 al 20 de marzo. Por otro lado, las matrículas para los estudiantes ingresantes se llevarán a cabo del 06 al 10 de abril.
+      </p>
+    </div>
+  </section>
+
+</div>

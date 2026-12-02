@@ -1,0 +1,672 @@
+.admision-wrapper {
+  width: 100%;
+  position: relative;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #4a5568;
+  background-color: #ffffff;
+  overflow: hidden;
+  animation: fadeInAdmision 0.35s ease-in-out;
+}
+
+@keyframes fadeInAdmision {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --------------------------------------------------
+   1. Banner Hero Superior (Graduación)
+   -------------------------------------------------- */
+.admision-wrapper .adm-hero-banner {
+  position: relative;
+  background: linear-gradient(rgba(10, 20, 42, 0.72), rgba(15, 23, 42, 0.82)),
+              url('../../../../assets/images/vision-mision-bg.jpg') center center / cover no-repeat,
+              #1b2a49;
+  color: #ffffff;
+  padding: 88px 20px 84px 20px;
+  text-align: center;
+  box-shadow: inset 0 -10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.admision-wrapper .adm-hero-title {
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin-bottom: 10px;
+  color: #ffffff;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.admision-wrapper .adm-hero-breadcrumb {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0;
+  padding: 0;
+}
+
+.admision-wrapper .adm-hero-breadcrumb a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.admision-wrapper .adm-hero-breadcrumb a:hover {
+  color: #0f67f6;
+}
+
+.admision-wrapper .adm-bc-sep {
+  color: #aa73f5;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.admision-wrapper .adm-bc-current {
+  color: #e2e8f0;
+}
+
+/* --------------------------------------------------
+   2. Sección Intro: Proceso de ADMISIÓN 2026
+   -------------------------------------------------- */
+.admision-wrapper .adm-intro-section {
+  padding: 58px 20px 95px 20px;
+  background-color: #ffffff;
+}
+
+.admision-wrapper .adm-heading .adm-sub-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f67f6;
+  margin-bottom: 6px;
+}
+
+.admision-wrapper .adm-heading .adm-title-main {
+  font-family: 'Poppins', sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.15;
+  color: #08203a;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+.admision-wrapper .adm-divider {
+  margin: 14px 0 26px 0;
+  text-align: center;
+}
+
+.admision-wrapper .adm-divider-line {
+  display: inline-block;
+  width: 60px;
+  height: 2px;
+  background-color: #0f67f6;
+  vertical-align: middle;
+}
+
+.admision-wrapper .adm-intro-text {
+  max-width: 1110px;
+  margin: 0 auto;
+  color: #666666;
+  font-size: 15px;
+  line-height: 1.75;
+  text-align: justify;
+}
+
+/* --------------------------------------------------
+   3. Tarjetas de los 5 Programas (Fancy Box Layout 5)
+   -------------------------------------------------- */
+.admision-wrapper .adm-programs-section {
+  margin-top: -45px;
+  padding-bottom: 42px;
+  position: relative;
+  z-index: 5;
+}
+
+.admision-wrapper .adm-svg-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.admision-wrapper .adm-programs-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 24px;
+}
+
+.admision-wrapper .adm-fancy-card {
+  display: flex;
+}
+
+.admision-wrapper .adm-fancy-inner {
+  width: 100%;
+  text-align: center;
+  background-color: #ffffff;
+  padding: 34px 20px 30px 20px;
+  box-shadow: 0 0 74px rgba(3, 0, 44, 0.2);
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.admision-wrapper .adm-fancy-icon {
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 62px;
+  margin-bottom: 24px;
+  position: relative;
+  z-index: 2;
+}
+
+.admision-wrapper .adm-fancy-icon svg {
+  width: 58px;
+  height: 58px;
+  transition: transform 0.35s cubic-bezier(0.24, 0.74, 0.58, 1), filter 0.25s ease;
+}
+
+.admision-wrapper .adm-fancy-icon i {
+  font-size: 56px;
+  background-image: linear-gradient(to left, #7114EF, #1475F7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: #7114EF;
+  transition: transform 0.35s cubic-bezier(0.24, 0.74, 0.58, 1);
+  display: inline-block;
+}
+
+.admision-wrapper .adm-fancy-title {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.45;
+  color: #101130;
+  position: relative;
+  z-index: 2;
+  transition: color 0.3s cubic-bezier(0.24, 0.74, 0.58, 1);
+}
+
+.admision-wrapper .adm-fancy-link {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+}
+
+.admision-wrapper .adm-fancy-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  transform-origin: right center;
+  transform: scale(0, 1);
+  transition: transform 0.3s cubic-bezier(0.37, 0.31, 0.2, 0.85);
+}
+
+.admision-wrapper .adm-fancy-overlay::before,
+.admision-wrapper .adm-fancy-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.admision-wrapper .adm-fancy-overlay::before {
+  background-image: linear-gradient(to left, #1475F7, #7114EF);
+}
+
+.admision-wrapper .adm-fancy-overlay::after {
+  background-image: url('../../../../assets/images/overlay-shape1.png');
+  background-repeat: no-repeat;
+  background-position: top right;
+}
+
+.admision-wrapper .adm-fancy-inner:hover {
+  box-shadow: 0 18px 42px rgba(20, 117, 247, 0.28);
+}
+
+.admision-wrapper .adm-fancy-inner:hover .adm-fancy-overlay {
+  transform-origin: left center;
+  transform: scale(1, 1);
+}
+
+.admision-wrapper .adm-fancy-inner:hover .adm-fancy-title {
+  color: #ffffff;
+}
+
+.admision-wrapper .adm-fancy-inner:hover .adm-fancy-icon i {
+  background-image: none;
+  -webkit-text-fill-color: #ffffff;
+  color: #ffffff;
+  transform: rotateY(360deg);
+}
+
+.admision-wrapper .adm-fancy-inner:hover .adm-fancy-icon svg {
+  transform: rotateY(360deg);
+  filter: brightness(0) invert(1);
+}
+
+/* --------------------------------------------------
+   4. Requisitos de Admisión y Tabla de Costos
+   -------------------------------------------------- */
+.admision-wrapper .adm-req-header-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 34px;
+}
+
+.admision-wrapper .adm-req-card {
+  display: inline-flex;
+  align-items: center;
+  padding: 20px 24px;
+  background-color: #ffffff;
+  border-radius: 5px;
+  box-shadow: 0 0 16px rgba(138, 138, 138, 0.14);
+  border: 1px solid #f1f5f9;
+}
+
+.admision-wrapper .adm-req-icon {
+  width: 45px;
+  height: 45px;
+  min-width: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 18px;
+  background-color: #EBEAFF;
+  border-radius: 5px;
+}
+
+.admision-wrapper .adm-req-icon svg {
+  width: 26px;
+  height: 26px;
+}
+
+.admision-wrapper .adm-req-title {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #08203a;
+}
+
+.admision-wrapper .adm-req-columns {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 36px;
+  margin-bottom: 38px;
+}
+
+.admision-wrapper .adm-req-col {
+  font-size: 15px;
+  line-height: 1.75;
+  color: #555555;
+}
+
+.admision-wrapper .adm-req-block + .adm-req-block {
+  margin-top: 22px;
+}
+
+.admision-wrapper .adm-req-heading {
+  color: #1e293b;
+  margin-bottom: 6px;
+}
+
+.admision-wrapper .adm-req-sub {
+  color: #334155;
+  margin-top: 10px;
+  margin-bottom: 4px;
+}
+
+.admision-wrapper .adm-req-list {
+  list-style: none;
+  margin: 0 0 8px 0;
+  padding: 0;
+}
+
+.admision-wrapper .adm-req-list li {
+  margin-bottom: 2px;
+}
+
+/* Tablas Institucionales (Costos, Vacantes, Cronograma) */
+.admision-wrapper .adm-table-wrap {
+  width: 100%;
+  background: #ffffff;
+}
+
+.admision-wrapper .adm-table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.admision-wrapper .adm-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: #475569;
+  border-bottom: 1px solid #ececec;
+}
+
+.admision-wrapper .adm-table th,
+.admision-wrapper .adm-table td {
+  padding: 14px 14px;
+  border-top: 1px solid #ececec;
+  border-left: none;
+  border-right: none;
+  text-align: left;
+  background-color: #ffffff;
+  vertical-align: middle;
+}
+
+.admision-wrapper .adm-table thead th {
+  font-weight: 700;
+  color: #08203a;
+  background-color: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 2px solid #e2e8f0;
+  font-size: 13.5px;
+}
+
+.admision-wrapper .adm-table tbody tr:hover td {
+  background-color: #f8fbff;
+}
+
+.admision-wrapper .adm-costs-table {
+  max-width: 780px;
+}
+
+.admision-wrapper .adm-costs-table .adm-col-cost {
+  white-space: nowrap;
+  font-weight: 600;
+  color: #08203a;
+  width: 140px;
+}
+
+/* --------------------------------------------------
+   5. Preguntas Frecuentes (Acordeón Style 2)
+   -------------------------------------------------- */
+.admision-wrapper .adm-section-heading .adm-line-subtitle {
+  font-family: 'Roboto', 'Poppins', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #3630FF;
+  margin-bottom: 8px;
+}
+
+.admision-wrapper .adm-section-heading .adm-line-subtitle span {
+  position: relative;
+  padding-right: 68px;
+  display: inline-block;
+}
+
+.admision-wrapper .adm-section-heading .adm-line-subtitle span::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 3px;
+  background-color: #3630FF;
+}
+
+.admision-wrapper .adm-section-heading .adm-section-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.3;
+  color: #08203a;
+  margin: 0 0 36px 0;
+}
+
+.admision-wrapper .adm-text-highlight {
+  font-style: normal;
+  color: #3C2CFF;
+}
+
+.admision-wrapper .adm-accordion-item + .admision-wrapper .adm-accordion-item,
+.admision-wrapper .adm-accordion-item + .adm-accordion-item {
+  margin-top: 18px;
+}
+
+.admision-wrapper .adm-ac-title {
+  width: 100%;
+  text-align: left;
+  position: relative;
+  display: block;
+  background-color: #fafafa;
+  border: 1px solid #eaeaea;
+  border-radius: 5px;
+  padding: 15px 22px 15px 46px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  color: #08203a;
+  cursor: pointer;
+  transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+}
+
+.admision-wrapper .adm-ac-icon {
+  position: absolute;
+  top: 50%;
+  left: 16px;
+  transform: translateY(-50%);
+  width: 14px;
+  height: 14px;
+}
+
+.admision-wrapper .adm-ac-icon::before,
+.admision-wrapper .adm-ac-icon::after {
+  content: '';
+  position: absolute;
+  background-color: #08203a;
+  transition: transform 0.25s ease, opacity 0.25s ease, background-color 0.25s ease;
+}
+
+.admision-wrapper .adm-ac-icon::before {
+  width: 2px;
+  height: 14px;
+  top: 0;
+  left: 6px;
+}
+
+.admision-wrapper .adm-ac-icon::after {
+  width: 14px;
+  height: 2px;
+  top: 6px;
+  left: 0;
+}
+
+.admision-wrapper .adm-ac-title:hover,
+.admision-wrapper .adm-ac-title.active {
+  background-color: #0f67f6;
+  border-color: #0f67f6;
+  color: #ffffff;
+}
+
+.admision-wrapper .adm-ac-title:hover .adm-ac-icon::before,
+.admision-wrapper .adm-ac-title:hover .adm-ac-icon::after,
+.admision-wrapper .adm-ac-title.active .adm-ac-icon::before,
+.admision-wrapper .adm-ac-title.active .adm-ac-icon::after {
+  background-color: #ffffff;
+}
+
+.admision-wrapper .adm-ac-title.active .adm-ac-icon::before {
+  transform: rotate(90deg);
+  opacity: 0;
+}
+
+.admision-wrapper .adm-ac-content {
+  display: none;
+  color: #666666;
+  line-height: 1.7;
+  font-size: 15px;
+  padding: 18px 8px 6px 8px;
+}
+
+/* --------------------------------------------------
+   6. Cuadro de Vacantes y Cronograma
+   -------------------------------------------------- */
+.admision-wrapper .adm-vacantes-table th,
+.admision-wrapper .adm-vacantes-table td {
+  text-align: center;
+  font-size: 13.5px;
+  padding: 13px 10px;
+}
+
+.admision-wrapper .adm-vacantes-table .adm-col-prog {
+  text-align: left;
+  font-weight: 600;
+  color: #1e293b;
+  min-width: 210px;
+}
+
+.admision-wrapper .adm-vacantes-table .adm-row-total td {
+  font-weight: 700;
+  color: #08203a;
+  background-color: #f1f5f9;
+}
+
+.admision-wrapper .adm-cronograma-table {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.admision-wrapper .adm-cronograma-table .adm-col-num {
+  width: 55px;
+  text-align: center;
+  font-weight: 700;
+  color: #08203a;
+}
+
+.admision-wrapper .adm-cronograma-table .adm-col-date {
+  min-width: 205px;
+  font-weight: 500;
+  color: #1e293b;
+}
+
+/* --------------------------------------------------
+   7. Sección CTA Final: Resultados Admisión 2026
+   -------------------------------------------------- */
+.admision-wrapper .adm-results-cta-section {
+  background-image: url('../../../../assets/images/team-bg-section.png');
+  background-position: bottom center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 85px 20px 80px 20px;
+  margin-top: 25px;
+}
+
+.admision-wrapper .adm-results-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #006cff 0%, #1227b8 100%);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  padding: 15px 34px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 18px 36px rgba(15, 103, 246, 0.28);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+.admision-wrapper .adm-results-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 22px 42px rgba(18, 39, 184, 0.36);
+  filter: brightness(1.06);
+}
+
+.admision-wrapper .adm-results-notice {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #1e3a8a;
+  background-color: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  padding: 12px 20px;
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* --------------------------------------------------
+   8. Responsividad
+   -------------------------------------------------- */
+@media (max-width: 1024px) {
+  .admision-wrapper .adm-programs-section {
+    margin-top: 0;
+  }
+
+  .admision-wrapper .adm-intro-section {
+    padding-bottom: 42px;
+  }
+
+  .admision-wrapper .adm-programs-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .admision-wrapper .adm-section-heading .adm-section-title {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 767px) {
+  .admision-wrapper .adm-hero-banner {
+    padding: 64px 16px;
+  }
+
+  .admision-wrapper .adm-hero-title {
+    font-size: 32px;
+  }
+
+  .admision-wrapper .adm-heading .adm-title-main {
+    font-size: 32px;
+  }
+
+  .admision-wrapper .adm-programs-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .admision-wrapper .adm-req-columns {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .admision-wrapper .adm-section-heading .adm-section-title {
+    font-size: 28px;
+  }
+
+  .admision-wrapper .adm-ac-title {
+    font-size: 15.5px;
+    padding: 14px 16px 14px 42px;
+  }
+}
+
+@media (max-width: 480px) {
+  .admision-wrapper .adm-programs-grid {
+    grid-template-columns: 1fr;
+  }
+}

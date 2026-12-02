@@ -11,7 +11,10 @@ document.addEventListener('DOMContentLoaded', () => {
     'organizacion-institucional': document.getElementById('organizacionSection'),
     'plana-jerarquica': document.getElementById('planaJerarquicaSection'),
     'plana-docente': document.getElementById('planaDocenteSection'),
-    'local': document.getElementById('localSection')
+    'local': document.getElementById('localSection'),
+    'admision-2026': document.getElementById('admision2026Section'),
+    'matricula': document.getElementById('matriculaSection'),
+    'becas-creditos': document.getElementById('becasCreditosSection')
   };
 
   const menuNav = document.getElementById('headerMenuNav');
@@ -43,6 +46,15 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     if (activeKey === 'plana-docente' && typeof window.initPlanaDocenteView === 'function') {
       window.initPlanaDocenteView();
+    }
+    if (activeKey === 'admision-2026' && typeof window.initAdmision2026View === 'function') {
+      window.initAdmision2026View();
+    }
+    if (activeKey === 'matricula' && typeof window.initMatriculaView === 'function') {
+      window.initMatriculaView();
+    }
+    if (activeKey === 'becas-creditos' && typeof window.initBecasCreditosView === 'function') {
+      window.initBecasCreditosView();
     }
 
     // Cerrar menús desplegables y menú móvil inmediatamente al cambiar de sección

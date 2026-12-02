@@ -1,0 +1,356 @@
+/* ==========================================================================
+   MATRÍCULA - IESTP HUANTA
+   Replicado a detalle de https://iestphuanta.edu.pe/matricula/
+   Ubicación: components/cuerpo/botones/matricula/
+   ========================================================================== */
+
+.matricula-wrapper {
+  width: 100%;
+  position: relative;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #4a5568;
+  background-color: #ffffff;
+  overflow: hidden;
+  animation: fadeInMatricula 0.35s ease-in-out;
+}
+
+@keyframes fadeInMatricula {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --------------------------------------------------
+   1. Banner Hero Superior (Graduación)
+   -------------------------------------------------- */
+.matricula-wrapper .mat-hero-banner {
+  position: relative;
+  background: linear-gradient(rgba(10, 20, 42, 0.72), rgba(15, 23, 42, 0.82)),
+              url('../../../../assets/images/matricula-hero-bg.jpg') center center / cover no-repeat,
+              #1b2a49;
+  color: #ffffff;
+  padding: 88px 20px 84px 20px;
+  text-align: center;
+  box-shadow: inset 0 -10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.matricula-wrapper .mat-hero-title {
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin-bottom: 10px;
+  color: #ffffff;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.matricula-wrapper .mat-hero-breadcrumb {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0;
+  padding: 0;
+}
+
+.matricula-wrapper .mat-hero-breadcrumb a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.matricula-wrapper .mat-hero-breadcrumb a:hover {
+  color: #0f67f6;
+}
+
+.matricula-wrapper .mat-bc-sep {
+  color: #aa73f5;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.matricula-wrapper .mat-bc-current {
+  color: #e2e8f0;
+}
+
+/* --------------------------------------------------
+   2. Intro: Proceso de Matricula
+   -------------------------------------------------- */
+.matricula-wrapper .mat-intro-section {
+  padding: 58px 20px 26px 20px;
+  background-color: #ffffff;
+}
+
+.matricula-wrapper .mat-heading .mat-sub-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f67f6;
+  margin-bottom: 6px;
+}
+
+.matricula-wrapper .mat-heading .mat-title-main {
+  font-family: 'Poppins', sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.15;
+  color: #08203a;
+  margin: 0 0 26px 0;
+  letter-spacing: -0.5px;
+}
+
+.matricula-wrapper .mat-intro-text {
+  max-width: 1110px;
+  margin: 0 auto;
+  color: #555555;
+  font-size: 15px;
+  line-height: 1.75;
+  text-align: justify;
+}
+
+/* --------------------------------------------------
+   3. Requisitos para el proceso de matrícula
+   -------------------------------------------------- */
+.matricula-wrapper .mat-requirements-section {
+  padding: 18px 20px 34px 20px;
+  background-color: #ffffff;
+}
+
+.matricula-wrapper .mat-req-header-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.matricula-wrapper .mat-req-card {
+  display: inline-flex;
+  align-items: center;
+  padding: 20px 26px;
+  background-color: #ffffff;
+  border-radius: 5px;
+  box-shadow: 0 0 16px rgba(138, 138, 138, 0.14);
+  border: 1px solid #f1f5f9;
+}
+
+.matricula-wrapper .mat-req-icon {
+  width: 45px;
+  height: 45px;
+  min-width: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 18px;
+  background-color: #EBEAFF;
+  border-radius: 5px;
+}
+
+.matricula-wrapper .mat-req-icon svg {
+  width: 26px;
+  height: 26px;
+}
+
+.matricula-wrapper .mat-req-title {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #08203a;
+}
+
+.matricula-wrapper .mat-req-content {
+  max-width: 1110px;
+  margin: 0 auto;
+  font-size: 15px;
+  line-height: 1.75;
+  color: #555555;
+}
+
+.matricula-wrapper .mat-req-block + .mat-req-block {
+  margin-top: 20px;
+}
+
+.matricula-wrapper .mat-req-heading {
+  color: #1e293b;
+  margin-bottom: 4px;
+}
+
+.matricula-wrapper .mat-req-sub {
+  color: #475569;
+  margin-bottom: 6px;
+}
+
+.matricula-wrapper .mat-req-note {
+  color: #475569;
+  margin-top: 10px;
+}
+
+.matricula-wrapper .mat-req-list {
+  list-style: none;
+  margin: 0 0 6px 0;
+  padding: 0;
+}
+
+.matricula-wrapper .mat-req-list li {
+  margin-bottom: 3px;
+}
+
+/* --------------------------------------------------
+   4. Títulos destacados y Tablas (Tarifario y Reserva)
+   -------------------------------------------------- */
+.matricula-wrapper .mat-tarifario-section {
+  padding: 20px 20px 44px 20px;
+  background-color: #ffffff;
+}
+
+.matricula-wrapper .mat-section-heading .mat-section-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1.3;
+  color: #08203a;
+  margin: 0 0 28px 0;
+}
+
+.matricula-wrapper .mat-text-highlight {
+  font-style: normal;
+  color: #3C2CFF;
+}
+
+.matricula-wrapper .mat-table-wrap {
+  width: 100%;
+  background: transparent;
+}
+
+.matricula-wrapper .mat-table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.matricula-wrapper .mat-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: #475569;
+  border-bottom: 1px solid #ececec;
+}
+
+.matricula-wrapper .mat-table th,
+.matricula-wrapper .mat-table td {
+  padding: 13px 14px;
+  border-top: 1px solid #ececec;
+  border-left: none;
+  border-right: none;
+  text-align: left;
+  background-color: #ffffff;
+  vertical-align: middle;
+}
+
+.matricula-wrapper .mat-table thead th {
+  font-weight: 700;
+  color: #08203a;
+  background-color: #ffffff;
+  border-top: 1px solid #ececec;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14.5px;
+}
+
+.matricula-wrapper .mat-table tbody tr:hover td {
+  background-color: #f8fbff;
+}
+
+.matricula-wrapper .mat-tarifario-table {
+  max-width: 780px;
+}
+
+.matricula-wrapper .mat-tarifario-table .mat-col-cost {
+  white-space: nowrap;
+  font-weight: 600;
+  color: #08203a;
+  width: 165px;
+}
+
+/* --------------------------------------------------
+   5. Reserva de Matrícula (con team-bg-section.png)
+   -------------------------------------------------- */
+.matricula-wrapper .mat-reserva-section {
+  background-image: url('../../../../assets/images/team-bg-section.png');
+  background-position: bottom center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 36px 20px 28px 20px;
+}
+
+.matricula-wrapper .mat-reserva-body {
+  max-width: 1110px;
+  margin: 0 auto;
+  font-size: 15px;
+  line-height: 1.75;
+  color: #475569;
+}
+
+.matricula-wrapper .mat-reserva-body p {
+  margin-bottom: 14px;
+}
+
+.matricula-wrapper .mat-reserva-table-wrap {
+  margin-top: 18px;
+}
+
+/* --------------------------------------------------
+   6. Nota Final de Fechas de Matrícula
+   -------------------------------------------------- */
+.matricula-wrapper .mat-dates-note-section {
+  padding: 20px 20px 72px 20px;
+  background-color: #ffffff;
+}
+
+.matricula-wrapper .mat-dates-note {
+  max-width: 1110px;
+  margin: 0 auto;
+  font-size: 15px;
+  line-height: 1.75;
+  color: #475569;
+}
+
+/* --------------------------------------------------
+   7. Responsividad
+   -------------------------------------------------- */
+@media (max-width: 1024px) {
+  .matricula-wrapper .mat-section-heading .mat-section-title {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 767px) {
+  .matricula-wrapper .mat-hero-banner {
+    padding: 64px 16px;
+  }
+
+  .matricula-wrapper .mat-hero-title {
+    font-size: 32px;
+  }
+
+  .matricula-wrapper .mat-heading .mat-title-main {
+    font-size: 32px;
+  }
+
+  .matricula-wrapper .mat-section-heading .mat-section-title {
+    font-size: 28px;
+  }
+
+  .matricula-wrapper .mat-req-card {
+    padding: 16px 18px;
+  }
+
+  .matricula-wrapper .mat-req-title {
+    font-size: 16px;
+  }
+}
