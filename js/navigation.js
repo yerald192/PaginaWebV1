@@ -14,7 +14,12 @@ document.addEventListener('DOMContentLoaded', () => {
     'local': document.getElementById('localSection'),
     'admision-2026': document.getElementById('admision2026Section'),
     'matricula': document.getElementById('matriculaSection'),
-    'becas-creditos': document.getElementById('becasCreditosSection')
+    'becas-creditos': document.getElementById('becasCreditosSection'),
+    'diseno-programacion-web': document.getElementById('disenoProgramacionWebSection'),
+    'enfermeria-tecnica': document.getElementById('enfermeriaTecnicaSection'),
+    'mecatronica-automotriz': document.getElementById('mecatronicaAutomotrizSection'),
+    'industrias-alimentos-bebidas': document.getElementById('industriasAlimentosBebidasSection'),
+    'produccion-agropecuaria': document.getElementById('produccionAgropecuariaSection')
   };
 
   const menuNav = document.getElementById('headerMenuNav');
@@ -55,6 +60,21 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     if (activeKey === 'becas-creditos' && typeof window.initBecasCreditosView === 'function') {
       window.initBecasCreditosView();
+    }
+    if (activeKey === 'diseno-programacion-web' && typeof window.initDisenoProgramacionWebView === 'function') {
+      window.initDisenoProgramacionWebView();
+    }
+    if (activeKey === 'enfermeria-tecnica' && typeof window.initEnfermeriaTecnicaView === 'function') {
+      window.initEnfermeriaTecnicaView();
+    }
+    if (activeKey === 'mecatronica-automotriz' && typeof window.initMecatronicaAutomotrizView === 'function') {
+      window.initMecatronicaAutomotrizView();
+    }
+    if (activeKey === 'industrias-alimentos-bebidas' && typeof window.initIndustriasAlimentosBebidasView === 'function') {
+      window.initIndustriasAlimentosBebidasView();
+    }
+    if (activeKey === 'produccion-agropecuaria' && typeof window.initProduccionAgropecuariaView === 'function') {
+      window.initProduccionAgropecuariaView();
     }
 
     // Cerrar menús desplegables y menú móvil inmediatamente al cambiar de sección

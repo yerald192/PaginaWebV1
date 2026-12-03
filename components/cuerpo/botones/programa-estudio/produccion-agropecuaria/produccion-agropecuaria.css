@@ -1,0 +1,1059 @@
+/* ==========================================================================
+   PRODUCCIÓN AGROPECUARIA - IESTP HUANTA
+   Replicado a detalle de https://iestphuanta.edu.pe/service/produccion-agropecuaria/
+   Ubicación: components/cuerpo/botones/programa-estudio/produccion-agropecuaria/
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Saira:wght@400;500;600;700&display=swap');
+
+.pa-wrapper {
+  --pa-primary: #0f67f6;
+  --pa-blue: #0859D7;
+  --pa-grad-from: #006cff;
+  --pa-grad-to: #1227b8;
+  --pa-navy-tab: #0C0094;
+  --pa-heading: #232323;
+  --pa-text: #777777;
+  --pa-text-muted: #888888;
+  width: 100%;
+  position: relative;
+  font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #383838;
+  background-color: #ffffff;
+  overflow-x: hidden;
+  animation: paFadeIn 0.35s ease-in-out;
+}
+
+@keyframes paFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.pa-container {
+  max-width: 1140px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* --------------------------------------------------
+   1. Banner Hero Superior (ct-pagetitle)
+   -------------------------------------------------- */
+.pa-wrapper .pa-hero-banner {
+  position: relative;
+  background-color: #000611;
+  background-image: linear-gradient(rgba(0, 6, 17, 0.75), rgba(0, 6, 17, 0.75)),
+                    url('../../../../../assets/images/dpw-banner-bg.png');
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 120px 20px;
+  text-align: center;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.pa-wrapper .pa-hero-title {
+  color: #ffffff;
+  font-family: 'Nunito', sans-serif;
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0 auto 8px auto;
+}
+
+.pa-wrapper .pa-hero-breadcrumb {
+  margin: 2px 0 0;
+  padding: 0;
+  list-style: none;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.pa-wrapper .pa-hero-breadcrumb li {
+  display: inline-flex;
+  align-items: center;
+  color: inherit;
+}
+
+.pa-wrapper .pa-hero-breadcrumb li a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.pa-wrapper .pa-hero-breadcrumb li a:hover {
+  color: var(--pa-primary);
+}
+
+.pa-wrapper .pa-bc-sep {
+  margin: 0 12px;
+  color: #aa73f5;
+  font-size: 13px;
+  font-weight: 700;
+  user-select: none;
+}
+
+/* --------------------------------------------------
+   2. Sección Principal: Collage + Descripción
+   -------------------------------------------------- */
+.pa-wrapper .pa-intro-section {
+  padding: 125px 0 65px 0;
+  background-color: #ffffff;
+}
+
+.pa-wrapper .pa-intro-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  margin-left: -15px;
+  margin-right: -15px;
+}
+
+.pa-wrapper .pa-intro-left {
+  width: 49.583%;
+  padding: 0 15px;
+}
+
+.pa-wrapper .pa-intro-left-inner {
+  margin-right: 45px;
+}
+
+.pa-wrapper .pa-intro-right {
+  width: 50.417%;
+  padding: 0 15px;
+}
+
+.pa-wrapper .pa-intro-right-inner {
+  margin-right: 5px;
+}
+
+/* Collage ct-banner4 */
+.pa-wrapper .pa-banner-collage {
+  position: relative;
+  padding-right: 94px;
+}
+
+.pa-wrapper .pa-banner-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 5px;
+}
+
+.pa-wrapper .pa-banner-image-sm {
+  max-width: 318px;
+  width: 65%;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background-color: #ffffff;
+  border-radius: 5px 0 0 0;
+  padding: 15px 0 15px 15px;
+}
+
+.pa-wrapper .pa-banner-image-sm img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 3px;
+}
+
+.pa-wrapper .pa-banner-ribbon {
+  font-family: 'Nunito', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+  position: absolute;
+  line-height: 82px;
+  white-space: nowrap;
+  background-color: var(--pa-primary);
+  text-align: center;
+  padding: 0 20px;
+  border-radius: 5px;
+  color: #ffffff;
+  width: 100%;
+  max-width: 322px;
+  overflow: hidden;
+  top: 0;
+  right: 82px;
+  transform-origin: top right;
+  transform: rotate(-90deg);
+}
+
+/* Columna Derecha: Textos y Fancy Boxes */
+.pa-wrapper .pa-heading-left {
+  text-align: left;
+  max-width: 558px;
+  margin-bottom: 21px;
+}
+
+.pa-wrapper .pa-sub-title {
+  color: var(--pa-blue);
+  font-family: 'Nunito', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+
+.pa-wrapper .pa-title-lg {
+  color: var(--pa-heading);
+  font-family: 'Nunito', sans-serif;
+  font-size: 45px;
+  font-weight: 800;
+  line-height: 1.22222222;
+  margin: 0;
+}
+
+.pa-wrapper .pa-intro-desc {
+  max-width: 96.795%;
+  margin-bottom: 30px;
+}
+
+.pa-wrapper .pa-intro-desc p {
+  max-width: 500px;
+  color: var(--pa-text);
+  font-family: 'Nunito', sans-serif;
+  font-size: 17px;
+  line-height: 1.58;
+  text-align: justify;
+  margin: 0;
+}
+
+.pa-wrapper .pa-titulacion-heading {
+  font-family: 'Nunito', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--pa-heading);
+  line-height: 1.22222222;
+  margin: 0 0 12px 0;
+}
+
+.pa-wrapper .pa-titulacion-text {
+  max-width: 500px;
+  color: var(--pa-text);
+  font-family: 'Nunito', sans-serif;
+  font-size: 17px;
+  line-height: 1.58;
+  margin: 0 0 28px 0;
+}
+
+.pa-wrapper .pa-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -15px;
+  margin-right: -15px;
+}
+
+.pa-wrapper .pa-meta-col {
+  width: 50%;
+  padding: 0 15px;
+  margin-bottom: 24px;
+}
+
+.pa-wrapper .pa-fancy-box {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+}
+
+.pa-wrapper .pa-fancy-icon {
+  min-width: 48px;
+  margin-right: 24px;
+  line-height: 1;
+  color: var(--pa-blue);
+  flex-shrink: 0;
+}
+
+.pa-wrapper .pa-fancy-icon svg {
+  width: 48px;
+  height: 48px;
+  display: block;
+  fill: var(--pa-blue);
+}
+
+.pa-wrapper .pa-fancy-col-modalidad .pa-fancy-icon {
+  min-width: 50px;
+}
+
+.pa-wrapper .pa-fancy-col-modalidad .pa-fancy-icon svg {
+  width: 50px;
+  height: 50px;
+}
+
+.pa-wrapper .pa-fancy-title {
+  color: #272727;
+  font-family: 'Nunito', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0 0 6px 0;
+}
+
+.pa-wrapper .pa-fancy-col-modalidad .pa-fancy-title {
+  font-size: 20px;
+}
+
+.pa-wrapper .pa-fancy-desc {
+  color: #666666;
+  font-family: 'Nunito', sans-serif;
+  font-size: 17px;
+  line-height: 1.58;
+}
+
+.pa-wrapper .pa-fancy-col-modalidad .pa-fancy-desc {
+  color: var(--pa-text);
+}
+
+/* --------------------------------------------------
+   3. Segundo Párrafo + Módulos Profesionales (Grid 2x2)
+   -------------------------------------------------- */
+.pa-wrapper .pa-modules-intro {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background-color: #ffffff;
+}
+
+.pa-wrapper .pa-secondary-text {
+  margin-bottom: 24px;
+}
+
+.pa-wrapper .pa-secondary-text p {
+  color: var(--pa-text-muted);
+  font-family: 'Nunito', sans-serif;
+  font-size: 17px;
+  line-height: 29px;
+  text-align: justify;
+  margin: 0 0 18px 0;
+}
+
+.pa-wrapper .pa-section-heading-center {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.pa-wrapper .pa-section-heading-center .pa-title-lg {
+  max-width: 558px;
+  margin: 0 auto;
+}
+
+/* Process Grid 2 (4 Módulos en 2x2 como col-xl-6) */
+.pa-wrapper .pa-modules-grid-section {
+  padding: 15px 0 10px 0;
+}
+
+.pa-wrapper .pa-process-grid {
+  position: relative;
+  z-index: 5;
+}
+
+.pa-wrapper .pa-process-divider {
+  width: 1170px;
+  max-width: 100%;
+  height: 131px;
+  position: absolute;
+  top: 22px;
+  left: 50%;
+  transform: translate(-50%, 0);
+  background-image: url('../../../../../assets/images/dpw-process-divider.png');
+  background-repeat: no-repeat;
+  background-position: center top;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.pa-wrapper .pa-process-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.pa-wrapper .pa-process-card {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.pa-wrapper .pa-process-icon-wrap {
+  width: 128px;
+  height: 128px;
+  background-color: #ffffff;
+  border-radius: 128px;
+  position: relative;
+  margin: 0 auto 28px auto;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pa-wrapper .pa-process-card:hover .pa-process-icon-wrap {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 36px rgba(15, 103, 246, 0.14);
+}
+
+.pa-wrapper .pa-process-icon-svg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 48px;
+  height: 48px;
+}
+
+.pa-wrapper .pa-process-icon-fa {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 46px;
+  line-height: 1;
+  background-image: linear-gradient(135deg, var(--pa-grad-from), var(--pa-grad-to));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: var(--pa-grad-from);
+}
+
+.pa-wrapper .pa-process-number {
+  font-family: 'Saira', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+  height: 70px;
+  width: 38px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  text-align: center;
+  z-index: 1;
+  padding: 8px 0;
+  line-height: 1.4;
+}
+
+.pa-wrapper .pa-process-number svg {
+  position: absolute;
+  top: 0;
+  left: -46px;
+  z-index: -1;
+}
+
+.pa-wrapper .pa-process-card:nth-child(even) .pa-process-number {
+  top: 0;
+  bottom: auto;
+  left: auto;
+  right: 0;
+  padding-top: 28px;
+}
+
+.pa-wrapper .pa-process-card:nth-child(even) .pa-process-number svg {
+  transform: scale(-1);
+  left: auto;
+  right: -46px;
+  top: -12px;
+}
+
+.pa-wrapper .pa-process-title {
+  font-family: 'Saira', sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  color: #232323;
+  line-height: 1.3;
+  margin: 0 0 22px 0;
+}
+
+.pa-wrapper .pa-process-desc {
+  font-family: 'Saira', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  padding: 20px 26px;
+  background-color: #ffffff;
+  border-radius: 5px;
+  color: #555555;
+  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
+}
+
+/* --------------------------------------------------
+   4. Pestañas de Competencias (Elementor Tabs)
+   -------------------------------------------------- */
+.pa-wrapper .pa-tabs-section {
+  padding: 15px 0 40px 0;
+}
+
+.pa-wrapper .pa-tabs {
+  text-align: left;
+}
+
+.pa-wrapper .pa-tabs-wrapper {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow: hidden;
+}
+
+.pa-wrapper .pa-tab-desktop-title {
+  position: relative;
+  display: inline-block;
+  padding: 20px 25px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--pa-navy-tab);
+  border: 1px solid transparent;
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.2s ease;
+}
+
+.pa-wrapper .pa-tab-desktop-title:hover {
+  color: var(--pa-blue);
+}
+
+.pa-wrapper .pa-tab-desktop-title.pa-active {
+  border-color: #d5d8dc;
+  border-bottom-style: none;
+  color: var(--pa-navy-tab);
+}
+
+.pa-wrapper .pa-tab-desktop-title.pa-active::before,
+.pa-wrapper .pa-tab-desktop-title.pa-active::after {
+  content: '';
+  display: block;
+  position: absolute;
+  bottom: 0;
+  height: 0;
+  width: 999em;
+  border-bottom: 1px solid #d5d8dc;
+}
+
+.pa-wrapper .pa-tab-desktop-title.pa-active::before {
+  right: 100%;
+}
+
+.pa-wrapper .pa-tab-desktop-title.pa-active::after {
+  left: 100%;
+}
+
+.pa-wrapper .pa-tab-mobile-title {
+  display: none;
+  cursor: pointer;
+  padding: 12px 15px;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+  color: var(--pa-navy-tab);
+  border: 1px solid #d5d8dc;
+  border-bottom: none;
+  background-color: #ffffff;
+}
+
+.pa-wrapper .pa-tab-mobile-title.pa-active {
+  background-color: #f8faff;
+}
+
+.pa-wrapper .pa-tabs-content-wrapper {
+  border: 1px solid #d5d8dc;
+  border-top: none;
+}
+
+.pa-wrapper .pa-tab-content {
+  display: none;
+  padding: 24px 25px;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #4a4a4a;
+}
+
+.pa-wrapper .pa-tab-content.pa-active {
+  display: block;
+}
+
+.pa-wrapper .pa-tab-content p {
+  margin: 0;
+  text-align: justify;
+}
+
+.pa-wrapper .pa-tab-content ul {
+  margin: 0;
+  padding-left: 22px;
+  list-style: disc;
+}
+
+.pa-wrapper .pa-tab-content li {
+  margin-bottom: 8px;
+  text-align: justify;
+}
+
+.pa-wrapper .pa-tab-content li:last-child {
+  margin-bottom: 0;
+}
+
+/* --------------------------------------------------
+   5. Plan de Estudios (Heading + Toggle + Botón Horario)
+   -------------------------------------------------- */
+.pa-wrapper .pa-plan-heading-section {
+  padding: 10px 0 21px 0;
+}
+
+.pa-wrapper .pa-plan-section {
+  padding: 0 0 55px 0;
+}
+
+.pa-wrapper .pa-toggle {
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.pa-wrapper .pa-toggle-item {
+  border-bottom: 1px solid #d5d8dc;
+}
+
+.pa-wrapper .pa-toggle-title {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  margin: 0;
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--pa-navy-tab);
+  outline: none;
+  user-select: none;
+  transition: background-color 0.2s ease;
+}
+
+.pa-wrapper .pa-toggle-title:hover {
+  background-color: #f8faff;
+}
+
+.pa-wrapper .pa-toggle-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  color: var(--pa-navy-tab);
+}
+
+.pa-wrapper .pa-toggle-icon-opened {
+  display: none;
+}
+
+.pa-wrapper .pa-toggle-item.pa-open .pa-toggle-icon-closed {
+  display: none;
+}
+
+.pa-wrapper .pa-toggle-item.pa-open .pa-toggle-icon-opened {
+  display: inline-block;
+}
+
+.pa-wrapper .pa-toggle-content {
+  display: none;
+  padding: 15px 15px 22px 15px;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 400;
+  overflow-x: auto;
+}
+
+.pa-wrapper .pa-toggle-item.pa-open .pa-toggle-content {
+  display: block;
+}
+
+.pa-wrapper .pa-plan-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+  border-bottom: 1px solid #ececf0;
+  border-left: 1px solid #ececf0;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.pa-wrapper .pa-plan-table th,
+.pa-wrapper .pa-plan-table td {
+  border-top: 1px solid #ececf0;
+  border-right: 1px solid #ececf0;
+  padding: 10px 14px;
+  text-align: left;
+  font-family: 'Nunito', sans-serif;
+  font-size: 15.5px;
+}
+
+.pa-wrapper .pa-plan-table th {
+  font-weight: 700;
+  color: #222222;
+  background-color: #f8fafc;
+}
+
+.pa-wrapper .pa-plan-table td {
+  color: #383838;
+  font-weight: 400;
+}
+
+.pa-wrapper .pa-plan-table th:nth-child(2),
+.pa-wrapper .pa-plan-table th:nth-child(3),
+.pa-wrapper .pa-plan-table td:nth-child(2),
+.pa-wrapper .pa-plan-table td:nth-child(3) {
+  text-align: center;
+  width: 180px;
+}
+
+/* Botón Horario */
+.pa-wrapper .pa-horario-btn-wrap {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.pa-wrapper .pa-btn-primary {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--pa-primary);
+  color: #ffffff;
+  font-family: 'Nunito', sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 60px;
+  padding: 0 29px;
+  border-radius: 5px;
+  text-decoration: none;
+  overflow: hidden;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.pa-wrapper .pa-btn-primary::after {
+  content: '';
+  background: #ffffff;
+  transition: all 0.8s;
+  position: absolute;
+  height: 120%;
+  width: 15px;
+  opacity: 0.2;
+  left: -35%;
+  top: -10%;
+  transform: rotate(15deg);
+}
+
+.pa-wrapper .pa-btn-primary:hover {
+  background: #0859D7;
+  color: #ffffff;
+}
+
+.pa-wrapper .pa-btn-primary:hover::after {
+  left: 130%;
+}
+
+.pa-wrapper .pa-btn-primary svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+  display: block;
+}
+
+/* --------------------------------------------------
+   6. Testimonios (ct-testimonial-carousel8)
+   -------------------------------------------------- */
+.pa-wrapper .pa-testimonials-section {
+  position: relative;
+  background-image: url('../../../../../assets/images/dpw-testimonios-bg.jpg');
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 95px 0 105px 0;
+  overflow: hidden;
+}
+
+.pa-wrapper .pa-testimonials-heading {
+  text-align: center;
+  max-width: 560px;
+  margin: 0 auto 52px auto;
+  position: relative;
+  z-index: 2;
+}
+
+.pa-wrapper .pa-testimonials-sub {
+  color: #063CAA;
+  font-family: 'Saira', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  text-transform: uppercase;
+  margin-bottom: 9px;
+}
+
+.pa-wrapper .pa-testimonials-title {
+  color: #000000;
+  font-family: 'Saira', sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 46px;
+  margin: 0;
+}
+
+.pa-wrapper .pa-testimonials-viewport {
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+}
+
+.pa-wrapper .pa-testimonials-track {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  transition: transform 0.45s cubic-bezier(0.24, 0.74, 0.58, 1);
+}
+
+.pa-wrapper .pa-testimonial-card {
+  background-color: #ffffff;
+  border-radius: 5px;
+  padding: 34px 30px 44px 40px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.pa-wrapper .pa-testimonial-card.is-highlighted {
+  box-shadow: 0 14px 34px rgba(15, 103, 246, 0.12);
+}
+
+.pa-wrapper .pa-quote-icon {
+  line-height: 1;
+  margin-bottom: 14px;
+}
+
+.pa-wrapper .pa-quote-icon svg {
+  width: 40px;
+  height: 40px;
+  transform: scale(-1);
+  display: inline-block;
+}
+
+.pa-wrapper .pa-quote-text {
+  font-family: 'Saira', sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #555555;
+  margin-bottom: 36px;
+}
+
+.pa-wrapper .pa-quote-author {
+  font-family: 'Nunito', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #191919;
+  margin: 0 0 7px 0;
+}
+
+.pa-wrapper .pa-quote-role {
+  font-family: 'Saira', sans-serif;
+  font-size: 15px;
+  color: #555555;
+}
+
+/* Slick Dots Style 6 */
+.pa-wrapper .pa-slick-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  margin: 18px 0 0 0;
+  padding: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.pa-wrapper .pa-slick-dots li button {
+  width: 16px;
+  height: 9px;
+  padding: 0;
+  border: none;
+  font-size: 0;
+  cursor: pointer;
+  background-image: linear-gradient(135deg, var(--pa-grad-from), var(--pa-grad-to));
+  opacity: 0.4;
+  transition: width 0.25s ease, opacity 0.25s ease;
+}
+
+.pa-wrapper .pa-slick-dots li.pa-dot-active button {
+  width: 32px;
+  opacity: 1;
+}
+
+/* Figura flotante decorativa */
+@keyframes paFloatTwo {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-20px);
+  }
+}
+
+.pa-wrapper .pa-float-shape {
+  position: absolute;
+  left: -320px;
+  bottom: -260px;
+  width: auto;
+  pointer-events: none;
+  z-index: 1;
+  animation: paFloatTwo 1.2s ease infinite alternate;
+}
+
+.pa-wrapper .pa-float-shape img {
+  display: block;
+  width: 239px;
+  height: auto;
+}
+
+/* --------------------------------------------------
+   Responsive Breakpoints (fiel a post-10162.css + theme.css)
+   -------------------------------------------------- */
+@media (max-width: 1400px) {
+  .pa-wrapper .pa-banner-collage {
+    padding-right: 64px;
+  }
+
+  .pa-wrapper .pa-banner-image-sm {
+    max-width: 202px;
+  }
+
+  .pa-wrapper .pa-banner-ribbon {
+    line-height: 52px;
+    font-size: 17px;
+    right: 52px;
+    max-width: 222px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .pa-wrapper .pa-hero-banner {
+    padding: 100px 20px;
+  }
+
+  .pa-wrapper .pa-process-divider {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .pa-wrapper .pa-intro-left-inner {
+    margin-right: 0;
+  }
+
+  .pa-wrapper .pa-intro-right-inner {
+    margin-right: 0;
+  }
+
+  .pa-wrapper .pa-title-lg {
+    font-size: 36px;
+  }
+
+  .pa-wrapper .pa-meta-col {
+    width: 100%;
+  }
+
+  .pa-wrapper .pa-testimonials-track {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .pa-wrapper .pa-hero-title {
+    font-size: 36px;
+  }
+
+  .pa-wrapper .pa-intro-section {
+    padding: 70px 0 40px 0;
+  }
+
+  .pa-wrapper .pa-intro-left,
+  .pa-wrapper .pa-intro-right {
+    width: 100%;
+  }
+
+  .pa-wrapper .pa-intro-left-inner {
+    margin-bottom: 43px;
+  }
+
+  .pa-wrapper .pa-heading-left {
+    max-width: 100%;
+  }
+
+  .pa-wrapper .pa-intro-desc {
+    max-width: 100%;
+  }
+
+  .pa-wrapper .pa-intro-desc p,
+  .pa-wrapper .pa-titulacion-text {
+    max-width: 100%;
+  }
+
+  .pa-wrapper .pa-title-lg {
+    font-size: 30px;
+  }
+
+  .pa-wrapper .pa-secondary-text p {
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  .pa-wrapper .pa-process-row {
+    grid-template-columns: 1fr;
+  }
+
+  /* Elementor tabs mobile mode */
+  .pa-wrapper .pa-tabs-wrapper {
+    display: none;
+  }
+
+  .pa-wrapper .pa-tab-mobile-title {
+    display: block;
+  }
+
+  .pa-wrapper .pa-tabs-content-wrapper {
+    border-top: none;
+  }
+
+  .pa-wrapper .pa-tab-content {
+    padding: 15px;
+    border-top: 1px solid #d5d8dc;
+  }
+
+  .pa-wrapper .pa-plan-table th:nth-child(2),
+  .pa-wrapper .pa-plan-table th:nth-child(3),
+  .pa-wrapper .pa-plan-table td:nth-child(2),
+  .pa-wrapper .pa-plan-table td:nth-child(3) {
+    width: auto;
+  }
+
+  .pa-wrapper .pa-testimonials-title {
+    font-size: 30px;
+    line-height: 38px;
+  }
+
+  .pa-wrapper .pa-testimonials-track {
+    grid-template-columns: 1fr;
+  }
+
+  .pa-wrapper .pa-testimonial-card {
+    padding: 28px 24px 36px 24px;
+  }
+}

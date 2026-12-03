@@ -1,0 +1,1059 @@
+/* ==========================================================================
+   INDUSTRIAS DE ALIMENTOS Y BEBIDAS - IESTP HUANTA
+   Replicado a detalle de https://iestphuanta.edu.pe/service/industrias-de-alimentos-y-bebidas/
+   Ubicación: components/cuerpo/botones/programa-estudio/industrias-alimentos-bebidas/
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Saira:wght@400;500;600;700&display=swap');
+
+.iab-wrapper {
+  --iab-primary: #0f67f6;
+  --iab-blue: #0859D7;
+  --iab-grad-from: #006cff;
+  --iab-grad-to: #1227b8;
+  --iab-navy-tab: #0C0094;
+  --iab-heading: #232323;
+  --iab-text: #777777;
+  --iab-text-muted: #888888;
+  width: 100%;
+  position: relative;
+  font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #383838;
+  background-color: #ffffff;
+  overflow-x: hidden;
+  animation: iabFadeIn 0.35s ease-in-out;
+}
+
+@keyframes iabFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.iab-container {
+  max-width: 1140px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* --------------------------------------------------
+   1. Banner Hero Superior (ct-pagetitle)
+   -------------------------------------------------- */
+.iab-wrapper .iab-hero-banner {
+  position: relative;
+  background-color: #000611;
+  background-image: linear-gradient(rgba(0, 6, 17, 0.75), rgba(0, 6, 17, 0.75)),
+                    url('../../../../../assets/images/dpw-banner-bg.png');
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 120px 20px;
+  text-align: center;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.iab-wrapper .iab-hero-title {
+  color: #ffffff;
+  font-family: 'Nunito', sans-serif;
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0 auto 8px auto;
+}
+
+.iab-wrapper .iab-hero-breadcrumb {
+  margin: 2px 0 0;
+  padding: 0;
+  list-style: none;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.iab-wrapper .iab-hero-breadcrumb li {
+  display: inline-flex;
+  align-items: center;
+  color: inherit;
+}
+
+.iab-wrapper .iab-hero-breadcrumb li a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.iab-wrapper .iab-hero-breadcrumb li a:hover {
+  color: var(--iab-primary);
+}
+
+.iab-wrapper .iab-bc-sep {
+  margin: 0 12px;
+  color: #aa73f5;
+  font-size: 13px;
+  font-weight: 700;
+  user-select: none;
+}
+
+/* --------------------------------------------------
+   2. Sección Principal: Collage + Descripción
+   -------------------------------------------------- */
+.iab-wrapper .iab-intro-section {
+  padding: 125px 0 65px 0;
+  background-color: #ffffff;
+}
+
+.iab-wrapper .iab-intro-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  margin-left: -15px;
+  margin-right: -15px;
+}
+
+.iab-wrapper .iab-intro-left {
+  width: 49.583%;
+  padding: 0 15px;
+}
+
+.iab-wrapper .iab-intro-left-inner {
+  margin-right: 45px;
+}
+
+.iab-wrapper .iab-intro-right {
+  width: 50.417%;
+  padding: 0 15px;
+}
+
+.iab-wrapper .iab-intro-right-inner {
+  margin-right: 5px;
+}
+
+/* Collage ct-banner4 */
+.iab-wrapper .iab-banner-collage {
+  position: relative;
+  padding-right: 94px;
+}
+
+.iab-wrapper .iab-banner-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 5px;
+}
+
+.iab-wrapper .iab-banner-image-sm {
+  max-width: 318px;
+  width: 65%;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background-color: #ffffff;
+  border-radius: 5px 0 0 0;
+  padding: 15px 0 15px 15px;
+}
+
+.iab-wrapper .iab-banner-image-sm img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 3px;
+}
+
+.iab-wrapper .iab-banner-ribbon {
+  font-family: 'Nunito', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+  position: absolute;
+  line-height: 82px;
+  white-space: nowrap;
+  background-color: var(--iab-primary);
+  text-align: center;
+  padding: 0 20px;
+  border-radius: 5px;
+  color: #ffffff;
+  width: 100%;
+  max-width: 322px;
+  overflow: hidden;
+  top: 0;
+  right: 82px;
+  transform-origin: top right;
+  transform: rotate(-90deg);
+}
+
+/* Columna Derecha: Textos y Fancy Boxes */
+.iab-wrapper .iab-heading-left {
+  text-align: left;
+  max-width: 558px;
+  margin-bottom: 21px;
+}
+
+.iab-wrapper .iab-sub-title {
+  color: var(--iab-blue);
+  font-family: 'Nunito', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+
+.iab-wrapper .iab-title-lg {
+  color: var(--iab-heading);
+  font-family: 'Nunito', sans-serif;
+  font-size: 45px;
+  font-weight: 800;
+  line-height: 1.22222222;
+  margin: 0;
+}
+
+.iab-wrapper .iab-intro-desc {
+  max-width: 96.795%;
+  margin-bottom: 30px;
+}
+
+.iab-wrapper .iab-intro-desc p {
+  max-width: 500px;
+  color: var(--iab-text);
+  font-family: 'Nunito', sans-serif;
+  font-size: 17px;
+  line-height: 1.58;
+  text-align: justify;
+  margin: 0;
+}
+
+.iab-wrapper .iab-titulacion-heading {
+  font-family: 'Nunito', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--iab-heading);
+  line-height: 1.22222222;
+  margin: 0 0 12px 0;
+}
+
+.iab-wrapper .iab-titulacion-text {
+  max-width: 500px;
+  color: var(--iab-text);
+  font-family: 'Nunito', sans-serif;
+  font-size: 17px;
+  line-height: 1.58;
+  margin: 0 0 28px 0;
+}
+
+.iab-wrapper .iab-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -15px;
+  margin-right: -15px;
+}
+
+.iab-wrapper .iab-meta-col {
+  width: 50%;
+  padding: 0 15px;
+  margin-bottom: 24px;
+}
+
+.iab-wrapper .iab-fancy-box {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+}
+
+.iab-wrapper .iab-fancy-icon {
+  min-width: 48px;
+  margin-right: 24px;
+  line-height: 1;
+  color: var(--iab-blue);
+  flex-shrink: 0;
+}
+
+.iab-wrapper .iab-fancy-icon svg {
+  width: 48px;
+  height: 48px;
+  display: block;
+  fill: var(--iab-blue);
+}
+
+.iab-wrapper .iab-fancy-col-modalidad .iab-fancy-icon {
+  min-width: 50px;
+}
+
+.iab-wrapper .iab-fancy-col-modalidad .iab-fancy-icon svg {
+  width: 50px;
+  height: 50px;
+}
+
+.iab-wrapper .iab-fancy-title {
+  color: #272727;
+  font-family: 'Nunito', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0 0 6px 0;
+}
+
+.iab-wrapper .iab-fancy-col-modalidad .iab-fancy-title {
+  font-size: 20px;
+}
+
+.iab-wrapper .iab-fancy-desc {
+  color: #666666;
+  font-family: 'Nunito', sans-serif;
+  font-size: 17px;
+  line-height: 1.58;
+}
+
+.iab-wrapper .iab-fancy-col-modalidad .iab-fancy-desc {
+  color: var(--iab-text);
+}
+
+/* --------------------------------------------------
+   3. Segundo Párrafo + Módulos Profesionales (Grid 2x2)
+   -------------------------------------------------- */
+.iab-wrapper .iab-modules-intro {
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background-color: #ffffff;
+}
+
+.iab-wrapper .iab-secondary-text p {
+  color: var(--iab-text-muted);
+  font-family: 'Nunito', sans-serif;
+  font-size: 17px;
+  line-height: 29px;
+  text-align: justify;
+  margin: 0 0 18px 0;
+}
+
+.iab-wrapper .iab-secondary-text {
+  margin-bottom: 24px;
+}
+
+.iab-wrapper .iab-section-heading-center {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.iab-wrapper .iab-section-heading-center .iab-title-lg {
+  max-width: 558px;
+  margin: 0 auto;
+}
+
+/* Process Grid 2 (4 Módulos en 2x2 como col-xl-6 col-lg-6) */
+.iab-wrapper .iab-modules-grid-section {
+  padding: 15px 0 10px 0;
+}
+
+.iab-wrapper .iab-process-grid {
+  position: relative;
+  z-index: 5;
+}
+
+.iab-wrapper .iab-process-divider {
+  width: 1170px;
+  max-width: 100%;
+  height: 131px;
+  position: absolute;
+  top: 22px;
+  left: 50%;
+  transform: translate(-50%, 0);
+  background-image: url('../../../../../assets/images/dpw-process-divider.png');
+  background-repeat: no-repeat;
+  background-position: center top;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.iab-wrapper .iab-process-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.iab-wrapper .iab-process-card {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.iab-wrapper .iab-process-icon-wrap {
+  width: 128px;
+  height: 128px;
+  background-color: #ffffff;
+  border-radius: 128px;
+  position: relative;
+  margin: 0 auto 28px auto;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.iab-wrapper .iab-process-card:hover .iab-process-icon-wrap {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 36px rgba(15, 103, 246, 0.14);
+}
+
+.iab-wrapper .iab-process-icon-svg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 48px;
+  height: 48px;
+}
+
+.iab-wrapper .iab-process-icon-fa {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 46px;
+  line-height: 1;
+  background-image: linear-gradient(135deg, var(--iab-grad-from), var(--iab-grad-to));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: var(--iab-grad-from);
+}
+
+.iab-wrapper .iab-process-number {
+  font-family: 'Saira', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+  height: 70px;
+  width: 38px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  text-align: center;
+  z-index: 1;
+  padding: 8px 0;
+  line-height: 1.4;
+}
+
+.iab-wrapper .iab-process-number svg {
+  position: absolute;
+  top: 0;
+  left: -46px;
+  z-index: -1;
+}
+
+.iab-wrapper .iab-process-card:nth-child(even) .iab-process-number {
+  top: 0;
+  bottom: auto;
+  left: auto;
+  right: 0;
+  padding-top: 28px;
+}
+
+.iab-wrapper .iab-process-card:nth-child(even) .iab-process-number svg {
+  transform: scale(-1);
+  left: auto;
+  right: -46px;
+  top: -12px;
+}
+
+.iab-wrapper .iab-process-title {
+  font-family: 'Saira', sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  color: #232323;
+  line-height: 1.3;
+  margin: 0 0 22px 0;
+}
+
+.iab-wrapper .iab-process-desc {
+  font-family: 'Saira', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  padding: 20px 26px;
+  background-color: #ffffff;
+  border-radius: 5px;
+  color: #555555;
+  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
+}
+
+/* --------------------------------------------------
+   4. Pestañas de Competencias (Elementor Tabs)
+   -------------------------------------------------- */
+.iab-wrapper .iab-tabs-section {
+  padding: 15px 0 40px 0;
+}
+
+.iab-wrapper .iab-tabs {
+  text-align: left;
+}
+
+.iab-wrapper .iab-tabs-wrapper {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow: hidden;
+}
+
+.iab-wrapper .iab-tab-desktop-title {
+  position: relative;
+  display: inline-block;
+  padding: 20px 25px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--iab-navy-tab);
+  border: 1px solid transparent;
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.2s ease;
+}
+
+.iab-wrapper .iab-tab-desktop-title:hover {
+  color: var(--iab-blue);
+}
+
+.iab-wrapper .iab-tab-desktop-title.iab-active {
+  border-color: #d5d8dc;
+  border-bottom-style: none;
+  color: var(--iab-navy-tab);
+}
+
+.iab-wrapper .iab-tab-desktop-title.iab-active::before,
+.iab-wrapper .iab-tab-desktop-title.iab-active::after {
+  content: '';
+  display: block;
+  position: absolute;
+  bottom: 0;
+  height: 0;
+  width: 999em;
+  border-bottom: 1px solid #d5d8dc;
+}
+
+.iab-wrapper .iab-tab-desktop-title.iab-active::before {
+  right: 100%;
+}
+
+.iab-wrapper .iab-tab-desktop-title.iab-active::after {
+  left: 100%;
+}
+
+.iab-wrapper .iab-tab-mobile-title {
+  display: none;
+  cursor: pointer;
+  padding: 12px 15px;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+  color: var(--iab-navy-tab);
+  border: 1px solid #d5d8dc;
+  border-bottom: none;
+  background-color: #ffffff;
+}
+
+.iab-wrapper .iab-tab-mobile-title.iab-active {
+  background-color: #f8faff;
+}
+
+.iab-wrapper .iab-tabs-content-wrapper {
+  border: 1px solid #d5d8dc;
+  border-top: none;
+}
+
+.iab-wrapper .iab-tab-content {
+  display: none;
+  padding: 24px 25px;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #4a4a4a;
+}
+
+.iab-wrapper .iab-tab-content.iab-active {
+  display: block;
+}
+
+.iab-wrapper .iab-tab-content p {
+  margin: 0;
+  text-align: justify;
+}
+
+.iab-wrapper .iab-tab-content ul {
+  margin: 0;
+  padding-left: 22px;
+  list-style: disc;
+}
+
+.iab-wrapper .iab-tab-content li {
+  margin-bottom: 8px;
+  text-align: justify;
+}
+
+.iab-wrapper .iab-tab-content li:last-child {
+  margin-bottom: 0;
+}
+
+/* --------------------------------------------------
+   5. Plan de Estudios (Heading + Toggle + Botón Horario)
+   -------------------------------------------------- */
+.iab-wrapper .iab-plan-heading-section {
+  padding: 10px 0 21px 0;
+}
+
+.iab-wrapper .iab-plan-section {
+  padding: 0 0 55px 0;
+}
+
+.iab-wrapper .iab-toggle {
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.iab-wrapper .iab-toggle-item {
+  border-bottom: 1px solid #d5d8dc;
+}
+
+.iab-wrapper .iab-toggle-title {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  margin: 0;
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--iab-navy-tab);
+  outline: none;
+  user-select: none;
+  transition: background-color 0.2s ease;
+}
+
+.iab-wrapper .iab-toggle-title:hover {
+  background-color: #f8faff;
+}
+
+.iab-wrapper .iab-toggle-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  color: var(--iab-navy-tab);
+}
+
+.iab-wrapper .iab-toggle-icon-opened {
+  display: none;
+}
+
+.iab-wrapper .iab-toggle-item.iab-open .iab-toggle-icon-closed {
+  display: none;
+}
+
+.iab-wrapper .iab-toggle-item.iab-open .iab-toggle-icon-opened {
+  display: inline-block;
+}
+
+.iab-wrapper .iab-toggle-content {
+  display: none;
+  padding: 15px 15px 22px 15px;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 400;
+  overflow-x: auto;
+}
+
+.iab-wrapper .iab-toggle-item.iab-open .iab-toggle-content {
+  display: block;
+}
+
+.iab-wrapper .iab-plan-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+  border-bottom: 1px solid #ececf0;
+  border-left: 1px solid #ececf0;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.iab-wrapper .iab-plan-table th,
+.iab-wrapper .iab-plan-table td {
+  border-top: 1px solid #ececf0;
+  border-right: 1px solid #ececf0;
+  padding: 10px 14px;
+  text-align: left;
+  font-family: 'Nunito', sans-serif;
+  font-size: 15.5px;
+}
+
+.iab-wrapper .iab-plan-table th {
+  font-weight: 700;
+  color: #222222;
+  background-color: #f8fafc;
+}
+
+.iab-wrapper .iab-plan-table td {
+  color: #383838;
+  font-weight: 400;
+}
+
+.iab-wrapper .iab-plan-table th:nth-child(2),
+.iab-wrapper .iab-plan-table th:nth-child(3),
+.iab-wrapper .iab-plan-table td:nth-child(2),
+.iab-wrapper .iab-plan-table td:nth-child(3) {
+  text-align: center;
+  width: 180px;
+}
+
+/* Botón Horario */
+.iab-wrapper .iab-horario-btn-wrap {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.iab-wrapper .iab-btn-primary {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--iab-primary);
+  color: #ffffff;
+  font-family: 'Nunito', sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 60px;
+  padding: 0 29px;
+  border-radius: 5px;
+  text-decoration: none;
+  overflow: hidden;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.iab-wrapper .iab-btn-primary::after {
+  content: '';
+  background: #ffffff;
+  transition: all 0.8s;
+  position: absolute;
+  height: 120%;
+  width: 15px;
+  opacity: 0.2;
+  left: -35%;
+  top: -10%;
+  transform: rotate(15deg);
+}
+
+.iab-wrapper .iab-btn-primary:hover {
+  background: #0859D7;
+  color: #ffffff;
+}
+
+.iab-wrapper .iab-btn-primary:hover::after {
+  left: 130%;
+}
+
+.iab-wrapper .iab-btn-primary svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+  display: block;
+}
+
+/* --------------------------------------------------
+   6. Testimonios (ct-testimonial-carousel8)
+   -------------------------------------------------- */
+.iab-wrapper .iab-testimonials-section {
+  position: relative;
+  background-image: url('../../../../../assets/images/dpw-testimonios-bg.jpg');
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 95px 0 105px 0;
+  overflow: hidden;
+}
+
+.iab-wrapper .iab-testimonials-heading {
+  text-align: center;
+  max-width: 560px;
+  margin: 0 auto 52px auto;
+  position: relative;
+  z-index: 2;
+}
+
+.iab-wrapper .iab-testimonials-sub {
+  color: #063CAA;
+  font-family: 'Saira', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  text-transform: uppercase;
+  margin-bottom: 9px;
+}
+
+.iab-wrapper .iab-testimonials-title {
+  color: #000000;
+  font-family: 'Saira', sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 46px;
+  margin: 0;
+}
+
+.iab-wrapper .iab-testimonials-viewport {
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+}
+
+.iab-wrapper .iab-testimonials-track {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  transition: transform 0.45s cubic-bezier(0.24, 0.74, 0.58, 1);
+}
+
+.iab-wrapper .iab-testimonial-card {
+  background-color: #ffffff;
+  border-radius: 5px;
+  padding: 34px 30px 44px 40px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.iab-wrapper .iab-testimonial-card.is-highlighted {
+  box-shadow: 0 14px 34px rgba(15, 103, 246, 0.12);
+}
+
+.iab-wrapper .iab-quote-icon {
+  line-height: 1;
+  margin-bottom: 14px;
+}
+
+.iab-wrapper .iab-quote-icon svg {
+  width: 40px;
+  height: 40px;
+  transform: scale(-1);
+  display: inline-block;
+}
+
+.iab-wrapper .iab-quote-text {
+  font-family: 'Saira', sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #555555;
+  margin-bottom: 36px;
+}
+
+.iab-wrapper .iab-quote-author {
+  font-family: 'Nunito', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #191919;
+  margin: 0 0 7px 0;
+}
+
+.iab-wrapper .iab-quote-role {
+  font-family: 'Saira', sans-serif;
+  font-size: 15px;
+  color: #555555;
+}
+
+/* Slick Dots Style 6 */
+.iab-wrapper .iab-slick-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  margin: 18px 0 0 0;
+  padding: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.iab-wrapper .iab-slick-dots li button {
+  width: 16px;
+  height: 9px;
+  padding: 0;
+  border: none;
+  font-size: 0;
+  cursor: pointer;
+  background-image: linear-gradient(135deg, var(--iab-grad-from), var(--iab-grad-to));
+  opacity: 0.4;
+  transition: width 0.25s ease, opacity 0.25s ease;
+}
+
+.iab-wrapper .iab-slick-dots li.iab-dot-active button {
+  width: 32px;
+  opacity: 1;
+}
+
+/* Figura flotante decorativa */
+@keyframes iabFloatTwo {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-20px);
+  }
+}
+
+.iab-wrapper .iab-float-shape {
+  position: absolute;
+  left: -320px;
+  bottom: -260px;
+  width: auto;
+  pointer-events: none;
+  z-index: 1;
+  animation: iabFloatTwo 1.2s ease infinite alternate;
+}
+
+.iab-wrapper .iab-float-shape img {
+  display: block;
+  width: 239px;
+  height: auto;
+}
+
+/* --------------------------------------------------
+   Responsive Breakpoints (fiel a post-10151.css + theme.css)
+   -------------------------------------------------- */
+@media (max-width: 1400px) {
+  .iab-wrapper .iab-banner-collage {
+    padding-right: 64px;
+  }
+
+  .iab-wrapper .iab-banner-image-sm {
+    max-width: 202px;
+  }
+
+  .iab-wrapper .iab-banner-ribbon {
+    line-height: 52px;
+    font-size: 17px;
+    right: 52px;
+    max-width: 222px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .iab-wrapper .iab-hero-banner {
+    padding: 100px 20px;
+  }
+
+  .iab-wrapper .iab-process-divider {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .iab-wrapper .iab-intro-left-inner {
+    margin-right: 0;
+  }
+
+  .iab-wrapper .iab-intro-right-inner {
+    margin-right: 0;
+  }
+
+  .iab-wrapper .iab-title-lg {
+    font-size: 36px;
+  }
+
+  .iab-wrapper .iab-meta-col {
+    width: 100%;
+  }
+
+  .iab-wrapper .iab-testimonials-track {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .iab-wrapper .iab-hero-title {
+    font-size: 36px;
+  }
+
+  .iab-wrapper .iab-intro-section {
+    padding: 70px 0 40px 0;
+  }
+
+  .iab-wrapper .iab-intro-left,
+  .iab-wrapper .iab-intro-right {
+    width: 100%;
+  }
+
+  .iab-wrapper .iab-intro-left-inner {
+    margin-bottom: 43px;
+  }
+
+  .iab-wrapper .iab-heading-left {
+    max-width: 100%;
+  }
+
+  .iab-wrapper .iab-intro-desc {
+    max-width: 100%;
+  }
+
+  .iab-wrapper .iab-intro-desc p,
+  .iab-wrapper .iab-titulacion-text {
+    max-width: 100%;
+  }
+
+  .iab-wrapper .iab-title-lg {
+    font-size: 30px;
+  }
+
+  .iab-wrapper .iab-secondary-text p {
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  .iab-wrapper .iab-process-row {
+    grid-template-columns: 1fr;
+  }
+
+  /* Elementor tabs mobile mode */
+  .iab-wrapper .iab-tabs-wrapper {
+    display: none;
+  }
+
+  .iab-wrapper .iab-tab-mobile-title {
+    display: block;
+  }
+
+  .iab-wrapper .iab-tabs-content-wrapper {
+    border-top: none;
+  }
+
+  .iab-wrapper .iab-tab-content {
+    padding: 15px;
+    border-top: 1px solid #d5d8dc;
+  }
+
+  .iab-wrapper .iab-plan-table th:nth-child(2),
+  .iab-wrapper .iab-plan-table th:nth-child(3),
+  .iab-wrapper .iab-plan-table td:nth-child(2),
+  .iab-wrapper .iab-plan-table td:nth-child(3) {
+    width: auto;
+  }
+
+  .iab-wrapper .iab-testimonials-title {
+    font-size: 30px;
+    line-height: 38px;
+  }
+
+  .iab-wrapper .iab-testimonials-track {
+    grid-template-columns: 1fr;
+  }
+
+  .iab-wrapper .iab-testimonial-card {
+    padding: 28px 24px 36px 24px;
+  }
+}

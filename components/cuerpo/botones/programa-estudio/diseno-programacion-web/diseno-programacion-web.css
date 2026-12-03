@@ -1,0 +1,1054 @@
+/* ==========================================================================
+   DISEÑO Y PROGRAMACIÓN WEB - IESTP HUANTA
+   Replicado a detalle de https://iestphuanta.edu.pe/service/diseno-y-programacion-web/
+   Ubicación: components/cuerpo/botones/programa-estudio/diseno-programacion-web/
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Saira:wght@400;500;600;700&display=swap');
+
+.dpw-wrapper {
+  --dpw-primary: #0f67f6;
+  --dpw-blue: #0859D7;
+  --dpw-grad-from: #006cff;
+  --dpw-grad-to: #1227b8;
+  --dpw-navy-tab: #0C0094;
+  --dpw-heading: #232323;
+  --dpw-text: #777777;
+  --dpw-text-muted: #888888;
+  width: 100%;
+  position: relative;
+  font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #383838;
+  background-color: #ffffff;
+  overflow-x: hidden;
+  animation: dpwFadeIn 0.35s ease-in-out;
+}
+
+@keyframes dpwFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dpw-container {
+  max-width: 1140px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* --------------------------------------------------
+   1. Banner Hero Superior (ct-pagetitle)
+   -------------------------------------------------- */
+.dpw-wrapper .dpw-hero-banner {
+  position: relative;
+  background-color: #000611;
+  background-image: linear-gradient(rgba(0, 6, 17, 0.75), rgba(0, 6, 17, 0.75)),
+                    url('../../../../../assets/images/dpw-banner-bg.png');
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 120px 20px;
+  text-align: center;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.dpw-wrapper .dpw-hero-title {
+  color: #ffffff;
+  font-family: 'Nunito', sans-serif;
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0 auto 8px auto;
+}
+
+.dpw-wrapper .dpw-hero-breadcrumb {
+  margin: 2px 0 0;
+  padding: 0;
+  list-style: none;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.dpw-wrapper .dpw-hero-breadcrumb li {
+  display: inline-flex;
+  align-items: center;
+  color: inherit;
+}
+
+.dpw-wrapper .dpw-hero-breadcrumb li a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.dpw-wrapper .dpw-hero-breadcrumb li a:hover {
+  color: var(--dpw-primary);
+}
+
+.dpw-wrapper .dpw-bc-sep {
+  margin: 0 12px;
+  color: #aa73f5;
+  font-size: 13px;
+  font-weight: 700;
+  user-select: none;
+}
+
+/* --------------------------------------------------
+   2. Sección Principal: Foto Compuesta + Descripción
+   -------------------------------------------------- */
+.dpw-wrapper .dpw-intro-section {
+  padding: 125px 0 105px 0;
+  background-color: #ffffff;
+}
+
+.dpw-wrapper .dpw-intro-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  margin-left: -15px;
+  margin-right: -15px;
+}
+
+.dpw-wrapper .dpw-intro-left {
+  width: 49.583%;
+  padding: 0 15px;
+}
+
+.dpw-wrapper .dpw-intro-left-inner {
+  margin-right: 45px;
+}
+
+.dpw-wrapper .dpw-intro-right {
+  width: 50.417%;
+  padding: 0 15px;
+}
+
+.dpw-wrapper .dpw-intro-right-inner {
+  margin-right: 5px;
+}
+
+/* Collage ct-banner4 */
+.dpw-wrapper .dpw-banner-collage {
+  position: relative;
+  padding-right: 94px;
+}
+
+.dpw-wrapper .dpw-banner-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 5px;
+}
+
+.dpw-wrapper .dpw-banner-image-sm {
+  max-width: 318px;
+  width: 65%;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background-color: #ffffff;
+  border-radius: 5px 0 0 0;
+  padding: 15px 0 15px 15px;
+}
+
+.dpw-wrapper .dpw-banner-image-sm img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 3px;
+}
+
+.dpw-wrapper .dpw-banner-ribbon {
+  font-family: 'Nunito', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+  position: absolute;
+  line-height: 82px;
+  white-space: nowrap;
+  background-color: var(--dpw-primary);
+  text-align: center;
+  padding: 0 20px;
+  border-radius: 5px;
+  color: #ffffff;
+  width: 100%;
+  max-width: 322px;
+  overflow: hidden;
+  top: 0;
+  right: 82px;
+  transform-origin: top right;
+  transform: rotate(-90deg);
+}
+
+/* Columna Derecha: Textos y Fancy Boxes */
+.dpw-wrapper .dpw-heading-left {
+  text-align: left;
+  max-width: 87.018%;
+  margin-bottom: 21px;
+}
+
+.dpw-wrapper .dpw-sub-title {
+  color: var(--dpw-blue);
+  font-family: 'Nunito', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+
+.dpw-wrapper .dpw-title-lg {
+  color: var(--dpw-heading);
+  font-family: 'Nunito', sans-serif;
+  font-size: 45px;
+  font-weight: 800;
+  line-height: 1.22222222;
+  margin: 0;
+}
+
+.dpw-wrapper .dpw-intro-desc {
+  max-width: 96.795%;
+  margin-bottom: 30px;
+}
+
+.dpw-wrapper .dpw-intro-desc p {
+  max-width: 500px;
+  color: var(--dpw-text);
+  font-family: 'Nunito', sans-serif;
+  font-size: 17px;
+  line-height: 1.58;
+  text-align: justify;
+  margin: 0;
+}
+
+.dpw-wrapper .dpw-titulacion-heading {
+  font-family: 'Nunito', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--dpw-heading);
+  line-height: 1.22222222;
+  margin: 0 0 12px 0;
+}
+
+.dpw-wrapper .dpw-titulacion-text {
+  max-width: 500px;
+  color: var(--dpw-text);
+  font-family: 'Nunito', sans-serif;
+  font-size: 17px;
+  line-height: 1.58;
+  margin: 0 0 28px 0;
+}
+
+.dpw-wrapper .dpw-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -15px;
+  margin-right: -15px;
+}
+
+.dpw-wrapper .dpw-meta-col {
+  width: 50%;
+  padding: 0 15px;
+  margin-bottom: 24px;
+}
+
+.dpw-wrapper .dpw-fancy-box {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+}
+
+.dpw-wrapper .dpw-fancy-icon {
+  min-width: 48px;
+  margin-right: 24px;
+  line-height: 1;
+  color: var(--dpw-blue);
+  flex-shrink: 0;
+}
+
+.dpw-wrapper .dpw-fancy-icon svg {
+  width: 48px;
+  height: 48px;
+  display: block;
+  fill: var(--dpw-blue);
+}
+
+.dpw-wrapper .dpw-fancy-col-modalidad .dpw-fancy-icon {
+  min-width: 50px;
+}
+
+.dpw-wrapper .dpw-fancy-col-modalidad .dpw-fancy-icon svg {
+  width: 50px;
+  height: 50px;
+}
+
+.dpw-wrapper .dpw-fancy-title {
+  color: #272727;
+  font-family: 'Nunito', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0 0 6px 0;
+}
+
+.dpw-wrapper .dpw-fancy-col-modalidad .dpw-fancy-title {
+  font-size: 20px;
+}
+
+.dpw-wrapper .dpw-fancy-desc {
+  color: #666666;
+  font-family: 'Nunito', sans-serif;
+  font-size: 17px;
+  line-height: 1.58;
+}
+
+.dpw-wrapper .dpw-fancy-col-modalidad .dpw-fancy-desc {
+  color: var(--dpw-text);
+}
+
+/* --------------------------------------------------
+   3. Segundo Párrafo + Módulos Profesionales
+   -------------------------------------------------- */
+.dpw-wrapper .dpw-modules-intro {
+  margin-top: -95px;
+  padding-bottom: 10px;
+  background-color: transparent;
+  position: relative;
+  z-index: 2;
+}
+
+.dpw-wrapper .dpw-secondary-text {
+  color: var(--dpw-text-muted);
+  font-family: 'Nunito', sans-serif;
+  font-size: 17px;
+  line-height: 29px;
+  text-align: justify;
+  margin-bottom: 24px;
+}
+
+.dpw-wrapper .dpw-section-heading-center {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.dpw-wrapper .dpw-section-heading-center .dpw-title-lg {
+  max-width: 558px;
+  margin: 0 auto;
+}
+
+/* Process Grid 2 (3 Módulos) */
+.dpw-wrapper .dpw-modules-grid-section {
+  padding: 15px 0 10px 0;
+}
+
+.dpw-wrapper .dpw-process-grid {
+  position: relative;
+  z-index: 5;
+}
+
+.dpw-wrapper .dpw-process-divider {
+  width: 1170px;
+  max-width: 100%;
+  height: 131px;
+  position: absolute;
+  top: 22px;
+  left: 50%;
+  transform: translate(-50%, 0);
+  background-image: url('../../../../../assets/images/dpw-process-divider.png');
+  background-repeat: no-repeat;
+  background-position: center top;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.dpw-wrapper .dpw-process-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.dpw-wrapper .dpw-process-card {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.dpw-wrapper .dpw-process-icon-wrap {
+  width: 128px;
+  height: 128px;
+  background-color: #ffffff;
+  border-radius: 128px;
+  position: relative;
+  margin: 0 auto 28px auto;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dpw-wrapper .dpw-process-card:hover .dpw-process-icon-wrap {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 36px rgba(15, 103, 246, 0.14);
+}
+
+.dpw-wrapper .dpw-process-icon-svg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 48px;
+  height: 48px;
+}
+
+.dpw-wrapper .dpw-process-number {
+  font-family: 'Saira', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+  height: 70px;
+  width: 38px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  text-align: center;
+  z-index: 1;
+  padding: 8px 0;
+  line-height: 1.4;
+}
+
+.dpw-wrapper .dpw-process-number svg {
+  position: absolute;
+  top: 0;
+  left: -46px;
+  z-index: -1;
+}
+
+.dpw-wrapper .dpw-process-card:nth-child(even) .dpw-process-number {
+  top: 0;
+  bottom: auto;
+  left: auto;
+  right: 0;
+  padding-top: 28px;
+}
+
+.dpw-wrapper .dpw-process-card:nth-child(even) .dpw-process-number svg {
+  transform: scale(-1);
+  left: auto;
+  right: -46px;
+  top: -12px;
+}
+
+.dpw-wrapper .dpw-process-title {
+  font-family: 'Saira', sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  color: #232323;
+  line-height: 1.3;
+  margin: 0 0 22px 0;
+}
+
+.dpw-wrapper .dpw-process-desc {
+  font-family: 'Saira', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  padding: 20px 26px;
+  background-color: #ffffff;
+  border-radius: 5px;
+  color: #555555;
+  box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
+}
+
+/* --------------------------------------------------
+   4. Pestañas de Competencias (Elementor Tabs)
+   -------------------------------------------------- */
+.dpw-wrapper .dpw-tabs-section {
+  padding: 15px 0 40px 0;
+}
+
+.dpw-wrapper .dpw-tabs {
+  text-align: left;
+}
+
+.dpw-wrapper .dpw-tabs-wrapper {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow: hidden;
+}
+
+.dpw-wrapper .dpw-tab-desktop-title {
+  position: relative;
+  display: inline-block;
+  padding: 20px 25px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--dpw-navy-tab);
+  border: 1px solid transparent;
+  cursor: pointer;
+  user-select: none;
+  transition: color 0.2s ease;
+}
+
+.dpw-wrapper .dpw-tab-desktop-title:hover {
+  color: var(--dpw-blue);
+}
+
+.dpw-wrapper .dpw-tab-desktop-title.dpw-active {
+  border-color: #d5d8dc;
+  border-bottom-style: none;
+  color: var(--dpw-navy-tab);
+}
+
+.dpw-wrapper .dpw-tab-desktop-title.dpw-active::before,
+.dpw-wrapper .dpw-tab-desktop-title.dpw-active::after {
+  content: '';
+  display: block;
+  position: absolute;
+  bottom: 0;
+  height: 0;
+  width: 999em;
+  border-bottom: 1px solid #d5d8dc;
+}
+
+.dpw-wrapper .dpw-tab-desktop-title.dpw-active::before {
+  right: 100%;
+}
+
+.dpw-wrapper .dpw-tab-desktop-title.dpw-active::after {
+  left: 100%;
+}
+
+.dpw-wrapper .dpw-tab-mobile-title {
+  display: none;
+  cursor: pointer;
+  padding: 12px 15px;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 600;
+  color: var(--dpw-navy-tab);
+  border: 1px solid #d5d8dc;
+  border-bottom: none;
+  background-color: #ffffff;
+}
+
+.dpw-wrapper .dpw-tab-mobile-title.dpw-active {
+  background-color: #f8faff;
+}
+
+.dpw-wrapper .dpw-tabs-content-wrapper {
+  border: 1px solid #d5d8dc;
+  border-top: none;
+}
+
+.dpw-wrapper .dpw-tab-content {
+  display: none;
+  padding: 24px 25px;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #4a4a4a;
+}
+
+.dpw-wrapper .dpw-tab-content.dpw-active {
+  display: block;
+}
+
+.dpw-wrapper .dpw-tab-content p {
+  margin: 0;
+  text-align: justify;
+}
+
+.dpw-wrapper .dpw-tab-content ul {
+  margin: 0;
+  padding-left: 22px;
+  list-style: disc;
+}
+
+.dpw-wrapper .dpw-tab-content li {
+  margin-bottom: 8px;
+}
+
+.dpw-wrapper .dpw-tab-content li:last-child {
+  margin-bottom: 0;
+}
+
+/* --------------------------------------------------
+   5. Plan de Estudios (Heading + Toggle + Botón Horario)
+   -------------------------------------------------- */
+.dpw-wrapper .dpw-plan-heading-section {
+  padding: 10px 0 21px 0;
+}
+
+.dpw-wrapper .dpw-plan-section {
+  padding: 0 0 55px 0;
+}
+
+.dpw-wrapper .dpw-toggle {
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.dpw-wrapper .dpw-toggle-item {
+  border-bottom: 1px solid #d5d8dc;
+}
+
+.dpw-wrapper .dpw-toggle-title {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  margin: 0;
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--dpw-navy-tab);
+  outline: none;
+  user-select: none;
+  transition: background-color 0.2s ease;
+}
+
+.dpw-wrapper .dpw-toggle-title:hover {
+  background-color: #f8faff;
+}
+
+.dpw-wrapper .dpw-toggle-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  color: var(--dpw-navy-tab);
+}
+
+.dpw-wrapper .dpw-toggle-icon-opened {
+  display: none;
+}
+
+.dpw-wrapper .dpw-toggle-item.dpw-open .dpw-toggle-icon-closed {
+  display: none;
+}
+
+.dpw-wrapper .dpw-toggle-item.dpw-open .dpw-toggle-icon-opened {
+  display: inline-block;
+}
+
+.dpw-wrapper .dpw-toggle-content {
+  display: none;
+  padding: 15px 15px 22px 15px;
+  font-family: 'Nunito', sans-serif;
+  font-weight: 400;
+  overflow-x: auto;
+}
+
+.dpw-wrapper .dpw-toggle-item.dpw-open .dpw-toggle-content {
+  display: block;
+}
+
+.dpw-wrapper .dpw-plan-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-spacing: 0;
+  border-bottom: 1px solid #ececf0;
+  border-left: 1px solid #ececf0;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.dpw-wrapper .dpw-plan-table th,
+.dpw-wrapper .dpw-plan-table td {
+  border-top: 1px solid #ececf0;
+  border-right: 1px solid #ececf0;
+  padding: 10px 14px;
+  text-align: left;
+  font-family: 'Nunito', sans-serif;
+  font-size: 15.5px;
+}
+
+.dpw-wrapper .dpw-plan-table th {
+  font-weight: 700;
+  color: #222222;
+  background-color: #f8fafc;
+}
+
+.dpw-wrapper .dpw-plan-table td {
+  color: #383838;
+  font-weight: 400;
+}
+
+.dpw-wrapper .dpw-plan-table th:nth-child(2),
+.dpw-wrapper .dpw-plan-table th:nth-child(3),
+.dpw-wrapper .dpw-plan-table td:nth-child(2),
+.dpw-wrapper .dpw-plan-table td:nth-child(3) {
+  text-align: center;
+  width: 180px;
+}
+
+/* Botón Horario */
+.dpw-wrapper .dpw-horario-btn-wrap {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.dpw-wrapper .dpw-btn-primary {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: var(--dpw-primary);
+  color: #ffffff;
+  font-family: 'Nunito', sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 60px;
+  padding: 0 29px;
+  border-radius: 5px;
+  text-decoration: none;
+  overflow: hidden;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.dpw-wrapper .dpw-btn-primary::after {
+  content: '';
+  background: #ffffff;
+  transition: all 0.8s;
+  position: absolute;
+  height: 120%;
+  width: 15px;
+  opacity: 0.2;
+  left: -35%;
+  top: -10%;
+  transform: rotate(15deg);
+}
+
+.dpw-wrapper .dpw-btn-primary:hover {
+  background: #0859D7;
+  color: #ffffff;
+}
+
+.dpw-wrapper .dpw-btn-primary:hover::after {
+  left: 130%;
+}
+
+.dpw-wrapper .dpw-btn-primary svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+  display: block;
+}
+
+/* --------------------------------------------------
+   6. Testimonios (ct-testimonial-carousel8)
+   -------------------------------------------------- */
+.dpw-wrapper .dpw-testimonials-section {
+  position: relative;
+  background-image: url('../../../../../assets/images/dpw-testimonios-bg.jpg');
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 95px 0 105px 0;
+  overflow: hidden;
+}
+
+.dpw-wrapper .dpw-testimonials-heading {
+  text-align: center;
+  max-width: 560px;
+  margin: 0 auto 52px auto;
+  position: relative;
+  z-index: 2;
+}
+
+.dpw-wrapper .dpw-testimonials-sub {
+  color: #063CAA;
+  font-family: 'Saira', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  text-transform: uppercase;
+  margin-bottom: 9px;
+}
+
+.dpw-wrapper .dpw-testimonials-title {
+  color: #000000;
+  font-family: 'Saira', sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 46px;
+  margin: 0;
+}
+
+.dpw-wrapper .dpw-testimonials-viewport {
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+}
+
+.dpw-wrapper .dpw-testimonials-track {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  transition: transform 0.45s cubic-bezier(0.24, 0.74, 0.58, 1);
+}
+
+.dpw-wrapper .dpw-testimonial-card {
+  background-color: #ffffff;
+  border-radius: 5px;
+  padding: 34px 30px 44px 40px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dpw-wrapper .dpw-testimonial-card.is-highlighted {
+  box-shadow: 0 14px 34px rgba(15, 103, 246, 0.12);
+}
+
+.dpw-wrapper .dpw-quote-icon {
+  line-height: 1;
+  margin-bottom: 14px;
+}
+
+.dpw-wrapper .dpw-quote-icon svg {
+  width: 40px;
+  height: 40px;
+  transform: scale(-1);
+  display: inline-block;
+}
+
+.dpw-wrapper .dpw-quote-text {
+  font-family: 'Saira', sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  color: #555555;
+  margin-bottom: 36px;
+}
+
+.dpw-wrapper .dpw-quote-author {
+  font-family: 'Nunito', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #191919;
+  margin: 0 0 7px 0;
+}
+
+.dpw-wrapper .dpw-quote-role {
+  font-family: 'Saira', sans-serif;
+  font-size: 15px;
+  color: #555555;
+}
+
+/* Slick Dots Style 6 */
+.dpw-wrapper .dpw-slick-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  margin: 18px 0 0 0;
+  padding: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.dpw-wrapper .dpw-slick-dots li button {
+  width: 16px;
+  height: 9px;
+  padding: 0;
+  border: none;
+  font-size: 0;
+  cursor: pointer;
+  background-image: linear-gradient(135deg, var(--dpw-grad-from), var(--dpw-grad-to));
+  opacity: 0.4;
+  transition: width 0.25s ease, opacity 0.25s ease;
+}
+
+.dpw-wrapper .dpw-slick-dots li.dpw-dot-active button {
+  width: 32px;
+  opacity: 1;
+}
+
+/* Figura flotante decorativa */
+@keyframes dpwFloatTwo {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(-20px);
+  }
+}
+
+.dpw-wrapper .dpw-float-shape {
+  position: absolute;
+  left: -320px;
+  bottom: -260px;
+  width: auto;
+  pointer-events: none;
+  z-index: 1;
+  animation: dpwFloatTwo 1.2s ease infinite alternate;
+}
+
+.dpw-wrapper .dpw-float-shape img {
+  display: block;
+  width: 239px;
+  height: auto;
+}
+
+/* --------------------------------------------------
+   Responsive Breakpoints (fiel a post-637.css + theme.css)
+   -------------------------------------------------- */
+@media (max-width: 1400px) {
+  .dpw-wrapper .dpw-banner-collage {
+    padding-right: 64px;
+  }
+
+  .dpw-wrapper .dpw-banner-image-sm {
+    max-width: 202px;
+  }
+
+  .dpw-wrapper .dpw-banner-ribbon {
+    line-height: 52px;
+    font-size: 17px;
+    right: 52px;
+    max-width: 222px;
+  }
+}
+
+@media (max-width: 1199px) {
+  .dpw-wrapper .dpw-hero-banner {
+    padding: 100px 20px;
+  }
+
+  .dpw-wrapper .dpw-process-divider {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .dpw-wrapper .dpw-intro-left-inner {
+    margin-right: 0;
+  }
+
+  .dpw-wrapper .dpw-intro-right-inner {
+    margin-right: 0;
+  }
+
+  .dpw-wrapper .dpw-title-lg {
+    font-size: 36px;
+  }
+
+  .dpw-wrapper .dpw-meta-col {
+    width: 100%;
+  }
+
+  .dpw-wrapper .dpw-modules-intro {
+    margin-top: -40px;
+  }
+
+  .dpw-wrapper .dpw-process-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dpw-wrapper .dpw-testimonials-track {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .dpw-wrapper .dpw-hero-title {
+    font-size: 36px;
+  }
+
+  .dpw-wrapper .dpw-intro-section {
+    padding: 70px 0 60px 0;
+  }
+
+  .dpw-wrapper .dpw-intro-left,
+  .dpw-wrapper .dpw-intro-right {
+    width: 100%;
+  }
+
+  .dpw-wrapper .dpw-intro-left-inner {
+    margin-bottom: 43px;
+  }
+
+  .dpw-wrapper .dpw-heading-left {
+    max-width: 100%;
+  }
+
+  .dpw-wrapper .dpw-intro-desc {
+    max-width: 100%;
+  }
+
+  .dpw-wrapper .dpw-intro-desc p,
+  .dpw-wrapper .dpw-titulacion-text {
+    max-width: 100%;
+  }
+
+  .dpw-wrapper .dpw-title-lg {
+    font-size: 30px;
+  }
+
+  .dpw-wrapper .dpw-modules-intro {
+    margin-top: 0;
+  }
+
+  .dpw-wrapper .dpw-secondary-text {
+    font-size: 16px;
+    line-height: 26px;
+  }
+
+  .dpw-wrapper .dpw-process-row {
+    grid-template-columns: 1fr;
+  }
+
+  /* Elementor tabs mobile mode */
+  .dpw-wrapper .dpw-tabs-wrapper {
+    display: none;
+  }
+
+  .dpw-wrapper .dpw-tab-mobile-title {
+    display: block;
+  }
+
+  .dpw-wrapper .dpw-tabs-content-wrapper {
+    border-top: none;
+  }
+
+  .dpw-wrapper .dpw-tab-content {
+    padding: 15px;
+    border-top: 1px solid #d5d8dc;
+  }
+
+  .dpw-wrapper .dpw-plan-table th:nth-child(2),
+  .dpw-wrapper .dpw-plan-table th:nth-child(3),
+  .dpw-wrapper .dpw-plan-table td:nth-child(2),
+  .dpw-wrapper .dpw-plan-table td:nth-child(3) {
+    width: auto;
+  }
+
+  .dpw-wrapper .dpw-testimonials-title {
+    font-size: 30px;
+    line-height: 38px;
+  }
+
+  .dpw-wrapper .dpw-testimonials-track {
+    grid-template-columns: 1fr;
+  }
+
+  .dpw-wrapper .dpw-testimonial-card {
+    padding: 28px 24px 36px 24px;
+  }
+}
