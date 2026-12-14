@@ -19,7 +19,8 @@ document.addEventListener('DOMContentLoaded', () => {
     'enfermeria-tecnica': document.getElementById('enfermeriaTecnicaSection'),
     'mecatronica-automotriz': document.getElementById('mecatronicaAutomotrizSection'),
     'industrias-alimentos-bebidas': document.getElementById('industriasAlimentosBebidasSection'),
-    'produccion-agropecuaria': document.getElementById('produccionAgropecuariaSection')
+    'produccion-agropecuaria': document.getElementById('produccionAgropecuariaSection'),
+    'contactanos': document.getElementById('contactanosSection')
   };
 
   const menuNav = document.getElementById('headerMenuNav');
@@ -75,6 +76,9 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     if (activeKey === 'produccion-agropecuaria' && typeof window.initProduccionAgropecuariaView === 'function') {
       window.initProduccionAgropecuariaView();
+    }
+    if (activeKey === 'contactanos' && typeof window.initContactanosView === 'function') {
+      window.initContactanosView();
     }
 
     // Cerrar menús desplegables y menú móvil inmediatamente al cambiar de sección
