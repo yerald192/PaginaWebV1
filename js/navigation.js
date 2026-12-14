@@ -20,7 +20,8 @@ document.addEventListener('DOMContentLoaded', () => {
     'mecatronica-automotriz': document.getElementById('mecatronicaAutomotrizSection'),
     'industrias-alimentos-bebidas': document.getElementById('industriasAlimentosBebidasSection'),
     'produccion-agropecuaria': document.getElementById('produccionAgropecuariaSection'),
-    'contactanos': document.getElementById('contactanosSection')
+    'contactanos': document.getElementById('contactanosSection'),
+    'tupa': document.getElementById('tupaSection')
   };
 
   const menuNav = document.getElementById('headerMenuNav');
@@ -79,6 +80,9 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     if (activeKey === 'contactanos' && typeof window.initContactanosView === 'function') {
       window.initContactanosView();
+    }
+    if (activeKey === 'tupa' && typeof window.initTupaView === 'function') {
+      window.initTupaView();
     }
 
     // Cerrar menús desplegables y menú móvil inmediatamente al cambiar de sección
